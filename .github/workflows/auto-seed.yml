@@ -28,12 +28,12 @@ jobs:
   seed:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-go@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-go@v7
         with:
           go-version-file: go.mod
           cache: true
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
       - run: python3 -m unittest discover -s scripts -p 'test_*.py'
@@ -46,31 +46,33 @@ jobs:
           if [ "$DRY_RUN" = "true" ]; then extra="--dry-run"; fi
           python3 scripts/seed.py --max-new "$MAX_NEW" --commit $extra
 
-  publish:
+  build:
     needs: seed
     if: ${{ inputs.dry_run != 'true' }}
     runs-on: ubuntu-latest
     concurrency:
       group: pages
       cancel-in-progress: false
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+    outputs:
+      source_sha: ${{ steps.build.outputs.source_sha }}
     steps:
       # Pushes made with GITHUB_TOKEN do not start registry.yml. Check out
       # main again so this job publishes the commit created by the seed job.
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: main
           fetch-depth: 0
-      - uses: actions/setup-go@v5
+      - uses: actions/setup-go@v7
         with:
           go-version-file: go.mod
           cache: true
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
+      # Housekeeping only. An unrepairable manifest must not block the
+      # daily star snapshot that Hot rankings depend on.
       - name: Repair canonical Go module paths
+        continue-on-error: true
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 scripts/audit_go_modules.py --fix ./apps
@@ -117,16 +119,27 @@ jobs:
             -c user.email=actions@github.com \
             commit -m "metrics: record star snapshot $(date -u +%F)"
           git push origin HEAD:main
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: public
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
       - name: Verify published source
         env:
           PAGE_URL: ${{ steps.deployment.outputs.page_url }}
-          SOURCE_SHA: ${{ steps.build.outputs.source_sha }}
+          SOURCE_SHA: ${{ needs.build.outputs.source_sha }}
         run: |
           payload="$(curl -fsSL --retry 5 --retry-delay 3 \
             "${PAGE_URL%/}/index.json?source=$SOURCE_SHA")"
