@@ -1,0 +1,12 @@
+name = "tegratop"
+description = "📊 A Comprehensive TUI monitoring tool for Nvidia jetson boards"
+author = "pythops"
+homepage = "https://github.com/pythops/tegratop"
+readme = "https://raw.githubusercontent.com/pythops/tegratop/master/README.md"
+tags = ["cli"]
+category = "Monitoring"
+license = "GPL-3.0"
+
+[[installs]]
+type = "cargo"
+package = "tegratop"

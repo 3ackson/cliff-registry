@@ -1,0 +1,12 @@
+name = "cqlai"
+description = "Modern AI-powered CQL shell for Apache Cassandra® with rich terminal UI, cqlsh compatibility, and natural language q..."
+author = "axonops"
+homepage = "https://github.com/axonops/cqlai"
+readme = "https://raw.githubusercontent.com/axonops/cqlai/main/README.md"
+tags = ["cli"]
+category = "Shell utilities"
+license = "APACHE-2.0"
+
+[[installs]]
+type = "go"
+package = "github.com/axonops/cqlai@latest"

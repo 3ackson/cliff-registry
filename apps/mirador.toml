@@ -1,0 +1,12 @@
+name = "mirador"
+description = "An opinionated personal dashboard for your terminal — world clocks, calendar and agenda, weather, tasks, notes, mar..."
+author = "jchultarsky"
+homepage = "https://github.com/jchultarsky/mirador"
+readme = "https://raw.githubusercontent.com/jchultarsky/mirador/main/README.md"
+tags = ["cli"]
+category = "Productivity"
+license = "MIT"
+
+[[installs]]
+type = "cargo"
+package = "mirador"

@@ -1,0 +1,12 @@
+name = "portage-cli"
+description = "Command line tools for Gentoo"
+author = "lu-zero"
+homepage = "https://github.com/lu-zero/portage-cli"
+readme = "https://raw.githubusercontent.com/lu-zero/portage-cli/master/README.md"
+tags = ["cli"]
+category = "Networking"
+license = "MIT"
+
+[[installs]]
+type = "cargo"
+package = "portage-cli"

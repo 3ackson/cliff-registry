@@ -1,0 +1,12 @@
+name = "pricehist"
+description = "A command-line tool for fetching and formatting historical price data, with support for multiple data sources and out..."
+author = "chrisberkhout"
+homepage = "https://github.com/chrisberkhout/pricehist"
+readme = "https://raw.githubusercontent.com/chrisberkhout/pricehist/master/README.md"
+tags = ["cli"]
+category = "Networking"
+license = "MIT"
+
+[[installs]]
+type = "pipx"
+package = "pricehist"

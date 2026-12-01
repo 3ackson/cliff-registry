@@ -1,0 +1,12 @@
+name = "narsil"
+description = "Just enough harness: a daemon that runs your agents and a terminal UI that attaches to it"
+author = "AlexsJones"
+homepage = "https://github.com/AlexsJones/narsil"
+readme = "https://raw.githubusercontent.com/AlexsJones/narsil/main/README.md"
+tags = ["cli"]
+category = "AI tools"
+license = "MIT"
+
+[[installs]]
+type = "cargo"
+package = "narsil"

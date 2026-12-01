@@ -1,0 +1,12 @@
+name = "ai-renamer"
+description = "A Node.js CLI that uses Ollama and LM Studio models (Llava, Gemma, Llama etc.) to intelligently rename files by their..."
+author = "ozgrozer"
+homepage = "https://github.com/ozgrozer/ai-renamer"
+readme = "https://raw.githubusercontent.com/ozgrozer/ai-renamer/main/README.md"
+tags = ["cli"]
+category = "File management"
+license = "GPL-3.0"
+
+[[installs]]
+type = "npm"
+package = "ai-renamer"

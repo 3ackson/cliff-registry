@@ -1,0 +1,12 @@
+name = "bscan"
+description = "An asynchronous Python command-line tool for authorized network and service enumeration using configured scanning uti..."
+author = "Kirama97"
+homepage = "https://github.com/Kirama97/bscan"
+readme = "https://raw.githubusercontent.com/Kirama97/bscan/main/README.md"
+tags = ["cli"]
+category = "Security"
+license = "MIT"
+
+[[installs]]
+type = "pipx"
+package = "bscan"

@@ -1,0 +1,12 @@
+name = "agilerl"
+description = "Train and deploy specialized LLM agents on Arena from your terminal. SFT, DPO, distillation and multi-turn agentic RL..."
+author = "AgileRL"
+homepage = "https://github.com/AgileRL/AgileRL"
+readme = "https://raw.githubusercontent.com/AgileRL/AgileRL/main/README.md"
+tags = ["cli"]
+category = "AI tools"
+license = "APACHE-2.0"
+
+[[installs]]
+type = "pipx"
+package = "AgileRL"

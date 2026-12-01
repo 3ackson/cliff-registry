@@ -1,0 +1,12 @@
+name = "dns-switcher"
+description = "Switch system DNS from a terminal UI, with a latency test before you commit"
+author = "IovAnto"
+homepage = "https://github.com/IovAnto/dns-switcher"
+readme = "https://raw.githubusercontent.com/IovAnto/dns-switcher/main/README.md"
+tags = ["cli"]
+category = "Version control"
+license = "MIT"
+
+[[installs]]
+type = "cargo"
+package = "dns-switcher"

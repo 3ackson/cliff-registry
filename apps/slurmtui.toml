@@ -1,0 +1,12 @@
+name = "slurmtui"
+description = "Terminal UI for monitoring SLURM jobs"
+author = "WissamAntoun"
+homepage = "https://github.com/WissamAntoun/SlurmTUI"
+readme = "https://raw.githubusercontent.com/WissamAntoun/SlurmTUI/main/README.md"
+tags = ["cli"]
+category = "Monitoring"
+license = "MIT"
+
+[[installs]]
+type = "pipx"
+package = "SlurmTUI"

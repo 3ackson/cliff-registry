@@ -1,0 +1,12 @@
+name = "terraprism"
+description = "A beautiful terminal UI for viewing Terraform and OpenTofu plans"
+author = "CaptShanks"
+homepage = "https://github.com/CaptShanks/terraprism"
+readme = "https://raw.githubusercontent.com/CaptShanks/terraprism/main/README.md"
+tags = ["cli"]
+category = "DevOps"
+license = "OTHER"
+
+[[installs]]
+type = "go"
+package = "github.com/CaptShanks/terraprism@latest"

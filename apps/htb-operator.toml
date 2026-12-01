@@ -1,0 +1,12 @@
+name = "htb-operator"
+description = "Command-Line tool for accessing HTB"
+author = "user0x1337"
+homepage = "https://github.com/user0x1337/htb-operator"
+readme = "https://raw.githubusercontent.com/user0x1337/htb-operator/main/README.md"
+tags = ["cli"]
+category = "Shell utilities"
+license = "GPL-3.0"
+
+[[installs]]
+type = "pipx"
+package = "htb-operator"

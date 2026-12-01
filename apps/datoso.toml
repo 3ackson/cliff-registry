@@ -1,0 +1,12 @@
+name = "datoso"
+description = "Datoso is a Python command line tool to download and organize your Dat Roms."
+author = "laromicas"
+homepage = "https://github.com/laromicas/datoso"
+readme = "https://raw.githubusercontent.com/laromicas/datoso/master/README.md"
+tags = ["cli"]
+category = "File management"
+license = "MIT"
+
+[[installs]]
+type = "pipx"
+package = "datoso"

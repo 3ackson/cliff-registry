@@ -1,0 +1,12 @@
+name = "leaf"
+description = "Read PDFs, markdown files and web articles in the terminal."
+author = "DeepanshuMishraa"
+homepage = "https://github.com/DeepanshuMishraa/leaf"
+readme = "https://raw.githubusercontent.com/DeepanshuMishraa/leaf/main/README.md"
+tags = ["cli"]
+category = "File management"
+license = "MIT"
+
+[[installs]]
+type = "cargo"
+package = "leaf"

@@ -1,0 +1,12 @@
+name = "pzmod"
+description = "Keyboard-driven terminal app + CLI for Project Zomboid dedicated-server mods: Steam Workshop search, dependency resol..."
+author = "kldzj"
+homepage = "https://github.com/kldzj/pzmod"
+readme = "https://raw.githubusercontent.com/kldzj/pzmod/main/README.md"
+tags = ["cli"]
+category = "Developer tools"
+license = "MIT"
+
+[[installs]]
+type = "go"
+package = "github.com/kldzj/pzmod@latest"

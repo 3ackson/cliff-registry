@@ -1,0 +1,12 @@
+name = "aquoplay"
+description = "Terminal UI for streaming recordings from DTCP-IP compatible recorders. Wraps pydtcpip with mpv/ffplay playback, incl..."
+author = "Thlon157-YuiChan"
+homepage = "https://github.com/Thlon157-YuiChan/AquoPlay"
+readme = "https://raw.githubusercontent.com/Thlon157-YuiChan/AquoPlay/master/README.md"
+tags = ["cli"]
+category = "Shell utilities"
+license = "MIT"
+
+[[installs]]
+type = "go"
+package = "github.com/Thlon157-YuiChan/AquoPlay@latest"

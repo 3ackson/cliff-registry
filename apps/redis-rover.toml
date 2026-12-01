@@ -1,0 +1,12 @@
+name = "redis-rover"
+description = "Terminal UI for Redis: browse and filter keys, view and edit values, and watch live server metrics. Supports TLS and..."
+author = "danik-tro"
+homepage = "https://github.com/danik-tro/redis-rover"
+readme = "https://raw.githubusercontent.com/danik-tro/redis-rover/master/README.md"
+tags = ["cli"]
+category = "Networking"
+license = "MIT"
+
+[[installs]]
+type = "cargo"
+package = "redis-rover"

@@ -1,0 +1,12 @@
+name = "spacy-conll"
+description = "Pipeline component for spaCy (and other spaCy-wrapped parsers such as spacy-stanza and spacy-udpipe) that adds CoNLL..."
+author = "BramVanroy"
+homepage = "https://github.com/BramVanroy/spacy_conll"
+readme = "https://raw.githubusercontent.com/BramVanroy/spacy_conll/main/README.md"
+tags = ["cli"]
+category = "Shell utilities"
+license = "BSD-2-CLAUSE"
+
+[[installs]]
+type = "pipx"
+package = "spacy_conll"

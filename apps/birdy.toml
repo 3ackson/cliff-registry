@@ -1,0 +1,12 @@
+name = "birdy"
+description = "Birdy provides a command-line tool to work with Web Processing Services."
+author = "bird-house"
+homepage = "https://github.com/bird-house/birdy"
+readme = "https://raw.githubusercontent.com/bird-house/birdy/main/README.md"
+tags = ["cli"]
+category = "Monitoring"
+license = "APACHE-2.0"
+
+[[installs]]
+type = "pipx"
+package = "birdy"

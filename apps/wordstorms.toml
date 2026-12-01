@@ -1,0 +1,12 @@
+name = "wordstorms"
+description = "Word clouds that line up, so you can compare documents. Web app, command line tool and TypeScript library."
+author = "quimcastella"
+homepage = "https://github.com/quimcastella/wordstorms"
+readme = "https://raw.githubusercontent.com/quimcastella/wordstorms/master/README.md"
+tags = ["cli"]
+category = "DevOps"
+license = "APACHE-2.0"
+
+[[installs]]
+type = "npm"
+package = "wordstorms"

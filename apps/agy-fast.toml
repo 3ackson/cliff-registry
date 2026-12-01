@@ -1,0 +1,12 @@
+name = "agy-fast"
+description = "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31..."
+author = "INK-Q"
+homepage = "https://github.com/INK-Q/agy-fast"
+readme = "https://raw.githubusercontent.com/INK-Q/agy-fast/main/README.md"
+tags = ["cli"]
+category = "AI tools"
+license = "MIT"
+
+[[installs]]
+type = "npm"
+package = "agy-fast"

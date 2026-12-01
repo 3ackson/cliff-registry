@@ -1,0 +1,12 @@
+name = "canopy"
+description = "canopy is a terminal UI for developers running multiple AI coding agents in parallel. One view. All your agents."
+author = "isacssw"
+homepage = "https://github.com/isacssw/canopy"
+readme = "https://raw.githubusercontent.com/isacssw/canopy/main/README.md"
+tags = ["cli"]
+category = "AI tools"
+license = "MIT"
+
+[[installs]]
+type = "go"
+package = "github.com/isacssw/canopy@latest"

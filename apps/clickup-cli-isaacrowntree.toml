@@ -1,0 +1,12 @@
+name = "clickup-cli-isaacrowntree"
+description = "Command-line tool for ClickUp with git integration, GitHub linking, and AI agent support"
+author = "isaacrowntree"
+homepage = "https://github.com/isaacrowntree/clickup-cli"
+readme = "https://raw.githubusercontent.com/isaacrowntree/clickup-cli/main/README.md"
+tags = ["cli"]
+category = "AI tools"
+license = "MIT"
+
+[[installs]]
+type = "go"
+package = "github.com/isaacrowntree/clickup-cli@latest"

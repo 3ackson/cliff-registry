@@ -1,0 +1,12 @@
+name = "kontroll"
+description = "Kontroll allows to control your ZSA keyboard from the command line and scripts."
+author = "zsa"
+homepage = "https://github.com/zsa/kontroll"
+readme = "https://raw.githubusercontent.com/zsa/kontroll/main/README.md"
+tags = ["cli"]
+category = "Shell utilities"
+license = "MIT"
+
+[[installs]]
+type = "cargo"
+package = "kontroll"

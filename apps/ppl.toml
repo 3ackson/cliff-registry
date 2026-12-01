@@ -1,0 +1,12 @@
+name = "ppl"
+description = "The command line address book"
+author = "henrycatalinismith"
+homepage = "https://github.com/henrycatalinismith/ppl"
+readme = "https://raw.githubusercontent.com/henrycatalinismith/ppl/main/README.md"
+tags = ["cli"]
+category = "Shell utilities"
+license = "OTHER"
+
+[[installs]]
+type = "cargo"
+package = "ppl"

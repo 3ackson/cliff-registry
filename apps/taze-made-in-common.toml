@@ -1,0 +1,12 @@
+name = "taze-made-in-common"
+description = "🥦 A modern cli tool that keeps your deps fresh"
+author = "made-in-common"
+homepage = "https://github.com/made-in-common/taze"
+readme = "https://raw.githubusercontent.com/made-in-common/taze/main/README.md"
+tags = ["cli"]
+category = "Other"
+license = "MIT"
+
+[[installs]]
+type = "npm"
+package = "taze"

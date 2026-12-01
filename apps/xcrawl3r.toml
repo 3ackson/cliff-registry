@@ -1,0 +1,12 @@
+name = "xcrawl3r"
+description = "A command-line tool for recursively spidering webpages for URLs. It works by actively traversing websites, following..."
+author = "hueristiq"
+homepage = "https://github.com/hueristiq/xcrawl3r"
+readme = "https://raw.githubusercontent.com/hueristiq/xcrawl3r/main/README.md"
+tags = ["cli"]
+category = "Shell utilities"
+license = "MIT"
+
+[[installs]]
+type = "go"
+package = "github.com/hueristiq/xcrawl3r@latest"

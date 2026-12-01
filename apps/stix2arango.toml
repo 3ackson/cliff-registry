@@ -1,0 +1,12 @@
+name = "stix2arango"
+description = "stix2arango is a command line tool that takes a group of STIX 2.1 objects in a bundle and inserts them into ArangoDB..."
+author = "muchdogesec"
+homepage = "https://github.com/muchdogesec/stix2arango"
+readme = "https://raw.githubusercontent.com/muchdogesec/stix2arango/main/README.md"
+tags = ["cli"]
+category = "Shell utilities"
+license = "APACHE-2.0"
+
+[[installs]]
+type = "pipx"
+package = "stix2arango"

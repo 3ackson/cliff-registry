@@ -1,0 +1,12 @@
+name = "indi"
+description = "INDI is a command line tool to process in-vivo cardiac diffusion tensor imaging."
+author = "ImperialCollegeLondon"
+homepage = "https://github.com/ImperialCollegeLondon/INDI"
+readme = "https://raw.githubusercontent.com/ImperialCollegeLondon/INDI/main/README.md"
+tags = ["cli"]
+category = "Version control"
+license = "OTHER"
+
+[[installs]]
+type = "pipx"
+package = "INDI"

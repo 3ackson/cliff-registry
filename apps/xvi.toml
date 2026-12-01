@@ -1,0 +1,12 @@
+name = "xvi"
+description = "Hex editor with ncurses based user interface"
+author = "artemsen"
+homepage = "https://github.com/artemsen/xvi"
+readme = "https://raw.githubusercontent.com/artemsen/xvi/master/README.md"
+tags = ["cli"]
+category = "Other"
+license = "MIT"
+
+[[installs]]
+type = "cargo"
+package = "xvi"

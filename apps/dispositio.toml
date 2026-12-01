@@ -1,0 +1,12 @@
+name = "dispositio"
+description = "Dispositio is a terminal tool for planning large projects in simple markdown."
+author = "tsraveling"
+homepage = "https://github.com/tsraveling/dispositio"
+readme = "https://raw.githubusercontent.com/tsraveling/dispositio/main/README.md"
+tags = ["cli"]
+category = "Documentation"
+license = "GPL-3.0"
+
+[[installs]]
+type = "go"
+package = "github.com/tsraveling/dispositio@latest"

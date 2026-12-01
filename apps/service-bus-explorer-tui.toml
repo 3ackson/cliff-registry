@@ -1,0 +1,12 @@
+name = "service-bus-explorer-tui"
+description = "A cross-platform terminal UI for managing Azure Service Bus queues, topics, subscriptions, and messages. Built with R..."
+author = "CosX"
+homepage = "https://github.com/CosX/service-bus-explorer-tui"
+readme = "https://raw.githubusercontent.com/CosX/service-bus-explorer-tui/main/README.md"
+tags = ["cli"]
+category = "DevOps"
+license = "MIT"
+
+[[installs]]
+type = "cargo"
+package = "service-bus-explorer-tui"

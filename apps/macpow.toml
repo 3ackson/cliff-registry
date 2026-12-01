@@ -1,0 +1,12 @@
+name = "macpow"
+description = "💻🔋 Real-time power tree TUI for Apple Silicon"
+author = "k06a"
+homepage = "https://github.com/k06a/macpow"
+readme = "https://raw.githubusercontent.com/k06a/macpow/main/README.md"
+tags = ["cli"]
+category = "Productivity"
+license = "MIT"
+
+[[installs]]
+type = "cargo"
+package = "macpow"

@@ -1,0 +1,12 @@
+name = "plex-tui"
+description = "Keyboard-first terminal UI for browsing and watching Plex movies and TV on macOS and Linux."
+author = "so1omon563"
+homepage = "https://github.com/so1omon563/plex-tui"
+readme = "https://raw.githubusercontent.com/so1omon563/plex-tui/main/README.md"
+tags = ["cli"]
+category = "Music & media"
+license = "MIT"
+
+[[installs]]
+type = "pipx"
+package = "plex-tui"

@@ -1,0 +1,12 @@
+name = "ardia"
+description = "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Ma..."
+author = "ardia-browser"
+homepage = "https://github.com/ardia-browser/ardia"
+readme = "https://raw.githubusercontent.com/ardia-browser/ardia/main/README.md"
+tags = ["cli"]
+category = "AI tools"
+license = "GPL-3.0"
+
+[[installs]]
+type = "cargo"
+package = "ardia"

@@ -1,0 +1,12 @@
+name = "pqrs"
+description = "Command line tool for inspecting Parquet files"
+author = "manojkarthick"
+homepage = "https://github.com/manojkarthick/pqrs"
+readme = "https://raw.githubusercontent.com/manojkarthick/pqrs/master/README.md"
+tags = ["cli"]
+category = "File management"
+license = "APACHE-2.0"
+
+[[installs]]
+type = "cargo"
+package = "pqrs"

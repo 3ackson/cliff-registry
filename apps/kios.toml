@@ -1,0 +1,12 @@
+name = "kios"
+description = "Kubernetes TUI: k8s terminal UI for kubectl. Browse clusters, pod logs, exec, port-forward. A simple k9s / Lens alter..."
+author = "vsboldakov"
+homepage = "https://github.com/vsboldakov/kios"
+readme = "https://raw.githubusercontent.com/vsboldakov/kios/master/README.md"
+tags = ["cli"]
+category = "DevOps"
+license = "MIT"
+
+[[installs]]
+type = "npm"
+package = "kios"

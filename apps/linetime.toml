@@ -1,0 +1,12 @@
+name = "linetime"
+description = "Command line tool prefixing lines with a timestamp"
+author = "jordfras"
+homepage = "https://github.com/jordfras/linetime"
+readme = "https://raw.githubusercontent.com/jordfras/linetime/master/README.md"
+tags = ["cli"]
+category = "Productivity"
+license = "MIT"
+
+[[installs]]
+type = "cargo"
+package = "linetime"

@@ -1,0 +1,12 @@
+name = "dpcmder"
+description = "DataPower Commander (dpcmder) is a command-line tool I created for easier maintenance of files on DataPower appliance..."
+author = "croz-ltd"
+homepage = "https://github.com/croz-ltd/dpcmder"
+readme = "https://raw.githubusercontent.com/croz-ltd/dpcmder/master/README.md"
+tags = ["cli"]
+category = "File management"
+license = "MIT"
+
+[[installs]]
+type = "go"
+package = "github.com/croz-ltd/dpcmder@latest"

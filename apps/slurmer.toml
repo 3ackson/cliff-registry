@@ -1,0 +1,12 @@
+name = "slurmer"
+description = "A TUI application for monitoring and managing SLURM jobs."
+author = "wjwei-handsome"
+homepage = "https://github.com/wjwei-handsome/Slurmer"
+readme = "https://raw.githubusercontent.com/wjwei-handsome/Slurmer/main/README.md"
+tags = ["cli"]
+category = "Monitoring"
+license = "MIT"
+
+[[installs]]
+type = "cargo"
+package = "Slurmer"

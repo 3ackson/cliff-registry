@@ -1,0 +1,12 @@
+name = "linkedin-spider"
+description = "🕷️ LinkedIn Spider is a powerful, user-friendly command-line tool that helps you collect and analyze LinkedIn pr..."
+author = "alexcolls"
+homepage = "https://github.com/alexcolls/linkedin-spider"
+readme = "https://raw.githubusercontent.com/alexcolls/linkedin-spider/main/README.md"
+tags = ["cli"]
+category = "Shell utilities"
+license = "MIT"
+
+[[installs]]
+type = "pipx"
+package = "linkedin-spider"

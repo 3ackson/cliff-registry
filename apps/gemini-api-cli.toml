@@ -1,0 +1,12 @@
+name = "gemini-api-cli"
+description = "An (experimental) CLI for the Gemini API"
+author = "google-gemini"
+homepage = "https://github.com/google-gemini/gemini-api-cli"
+readme = "https://raw.githubusercontent.com/google-gemini/gemini-api-cli/main/README.md"
+tags = ["cli"]
+category = "AI tools"
+license = "APACHE-2.0"
+
+[[installs]]
+type = "go"
+package = "github.com/google-gemini/gemini-api-cli@latest"
