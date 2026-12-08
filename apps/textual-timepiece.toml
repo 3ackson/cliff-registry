@@ -1,0 +1,12 @@
+name = "textual-timepiece"
+description = "Various time related widgets & functionality for Textual."
+author = "ddkasa"
+homepage = "https://github.com/ddkasa/textual-timepiece"
+readme = "https://raw.githubusercontent.com/ddkasa/textual-timepiece/main/README.md"
+tags = ["cli"]
+category = "Productivity"
+license = "MIT"
+
+[[installs]]
+type = "pipx"
+package = "textual-timepiece"

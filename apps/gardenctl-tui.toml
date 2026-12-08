@@ -1,0 +1,12 @@
+name = "gardenctl-tui"
+description = "gtui - a terminal UI for Gardener: browse gardens, projects, seeds and shoots and start a shell, k9s or kubectl targe..."
+author = "jastBytes"
+homepage = "https://github.com/jastBytes/gardenctl-tui"
+readme = "https://raw.githubusercontent.com/jastBytes/gardenctl-tui/main/README.md"
+tags = ["tui"]
+category = "Shell utilities"
+license = "APACHE-2.0"
+
+[[installs]]
+type = "go"
+package = "github.com/jastbytes/gardenctl-tui@latest"

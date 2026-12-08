@@ -1,0 +1,12 @@
+name = "dsh-terminal-ui"
+description = "A claudecode style terminal UI for DeepSeek Harness, built with TypeScript, React 19, and Ink 7."
+author = "jame100101"
+homepage = "https://github.com/jame100101/dsh-terminal-ui"
+readme = "https://raw.githubusercontent.com/jame100101/dsh-terminal-ui/main/README.md"
+tags = ["cli"]
+category = "AI tools"
+license = "MIT"
+
+[[installs]]
+type = "npm"
+package = "dsh-terminal-ui"

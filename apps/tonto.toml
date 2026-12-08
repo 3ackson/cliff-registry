@@ -1,0 +1,12 @@
+name = "tonto"
+description = "a textual ontology modeling language with a fully-featured VS Code extension"
+author = "nemo-ufes"
+homepage = "https://github.com/nemo-ufes/tonto"
+readme = "https://raw.githubusercontent.com/nemo-ufes/tonto/main/README.md"
+tags = ["cli"]
+category = "Developer tools"
+license = "MIT"
+
+[[installs]]
+type = "npm"
+package = "tonto"

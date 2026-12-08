@@ -1,0 +1,12 @@
+name = "board-tui"
+description = "Zero-dependency terminal UI for Vercel Board — works in any terminal, with optional Rex integration"
+author = "fatwang2"
+homepage = "https://github.com/fatwang2/board-tui"
+readme = "https://raw.githubusercontent.com/fatwang2/board-tui/main/README.md"
+tags = ["cli"]
+category = "Developer tools"
+license = "MIT"
+
+[[installs]]
+type = "npm"
+package = "board-tui"

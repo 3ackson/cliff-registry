@@ -1,0 +1,12 @@
+name = "cli-github"
+description = ":smile_cat: A fancy GitHub client for command line."
+author = "IonicaBizau"
+homepage = "https://github.com/IonicaBizau/cli-github"
+readme = "https://raw.githubusercontent.com/IonicaBizau/cli-github/master/README.md"
+tags = ["cli"]
+category = "Version control"
+license = "MIT"
+
+[[installs]]
+type = "npm"
+package = "cli-github"

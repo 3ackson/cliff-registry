@@ -1,0 +1,12 @@
+name = "jellex"
+description = "TUI to filter JSON and JSON Lines data with Python syntax"
+author = "kellyjonbrazil"
+homepage = "https://github.com/kellyjonbrazil/jellex"
+readme = "https://raw.githubusercontent.com/kellyjonbrazil/jellex/master/README.md"
+tags = ["cli"]
+category = "Data tools"
+license = "MIT"
+
+[[installs]]
+type = "pipx"
+package = "jellex"

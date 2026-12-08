@@ -1,0 +1,12 @@
+name = "mpeg-ts-analyzer"
+description = "MPEG-2 Transport Stream analyzer for 188-byte TS, 192-byte M2TS and 204-byte TS: timing and compliance checks with a..."
+author = "small-teton"
+homepage = "https://github.com/small-teton/mpeg-ts-analyzer"
+readme = "https://raw.githubusercontent.com/small-teton/mpeg-ts-analyzer/master/README.md"
+tags = ["cli"]
+category = "Networking"
+license = "APACHE-2.0"
+
+[[installs]]
+type = "go"
+package = "github.com/small-teton/mpeg-ts-analyzer/v2@latest"

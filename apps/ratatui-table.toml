@@ -1,0 +1,12 @@
+name = "ratatui-table"
+description = "An experimental evolution of Ratatui’s built-in Table widget"
+author = "ratatui"
+homepage = "https://github.com/ratatui/ratatui-table"
+readme = "https://raw.githubusercontent.com/ratatui/ratatui-table/main/README.md"
+tags = ["cli"]
+category = "Other"
+license = "MIT"
+
+[[installs]]
+type = "cargo"
+package = "ratatui-table"

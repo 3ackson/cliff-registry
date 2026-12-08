@@ -1,0 +1,12 @@
+name = "ownmem"
+description = "Open-source, Git-native memory for AI coding agents — deterministic local recall for Claude Code, Codex, Cursor, Ge..."
+author = "grpcer"
+homepage = "https://github.com/grpcer/ownmem"
+readme = "https://raw.githubusercontent.com/grpcer/ownmem/main/README.md"
+tags = ["cli"]
+category = "AI tools"
+license = "APACHE-2.0"
+
+[[installs]]
+type = "npm"
+package = "ownmem"

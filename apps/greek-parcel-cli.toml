@@ -1,0 +1,12 @@
+name = "greek-parcel-cli"
+description = "A command-line tool for tracking parcels from major Greek courier services. Beautiful terminal output with multi-cour..."
+author = "eliac7"
+homepage = "https://github.com/eliac7/Greek-Parcel-CLI"
+readme = "https://raw.githubusercontent.com/eliac7/Greek-Parcel-CLI/master/README.md"
+tags = ["cli"]
+category = "Shell utilities"
+license = "MIT"
+
+[[installs]]
+type = "pipx"
+package = "Greek-Parcel-CLI"

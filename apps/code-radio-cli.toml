@@ -1,0 +1,12 @@
+name = "code-radio-cli"
+description = "🎵 A command line music radio client for https://coderadio.freecodecamp.org, written in Rust."
+author = "JasonWei512"
+homepage = "https://github.com/JasonWei512/code-radio-cli"
+readme = "https://raw.githubusercontent.com/JasonWei512/code-radio-cli/develop/README.md"
+tags = ["cli"]
+category = "Music & media"
+license = "MIT"
+
+[[installs]]
+type = "cargo"
+package = "code-radio-cli"

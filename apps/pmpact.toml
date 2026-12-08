@@ -1,0 +1,12 @@
+name = "pmpact"
+description = "A command line tool to convert Pact files to Postman collections."
+author = "ITV"
+homepage = "https://github.com/ITV/pmpact"
+readme = "https://raw.githubusercontent.com/ITV/pmpact/main/README.md"
+tags = ["cli"]
+category = "File management"
+license = "OTHER"
+
+[[installs]]
+type = "npm"
+package = "pmpact"

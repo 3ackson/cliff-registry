@@ -1,0 +1,12 @@
+name = "urwid-readline"
+description = "readline text edit for urwid"
+author = "rr-"
+homepage = "https://github.com/rr-/urwid_readline"
+readme = "https://raw.githubusercontent.com/rr-/urwid_readline/master/README.md"
+tags = ["cli"]
+category = "Other"
+license = "MIT"
+
+[[installs]]
+type = "pipx"
+package = "urwid_readline"

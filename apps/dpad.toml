@@ -1,0 +1,12 @@
+name = "dpad"
+description = "Stop juggling docker ps, stats and logs. A terminal UI and CLI for Docker and Podman."
+author = "spar"
+homepage = "https://github.com/spar/dpad"
+readme = "https://raw.githubusercontent.com/spar/dpad/main/README.md"
+tags = ["cli"]
+category = "Monitoring"
+license = "GPL-3.0"
+
+[[installs]]
+type = "go"
+package = "github.com/spar/dpad@latest"

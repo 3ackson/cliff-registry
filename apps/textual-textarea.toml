@@ -1,0 +1,12 @@
+name = "textual-textarea"
+description = "A text area (multi-line input) with syntax highlighting and autocomplete for Textual"
+author = "tconbeer"
+homepage = "https://github.com/tconbeer/textual-textarea"
+readme = "https://raw.githubusercontent.com/tconbeer/textual-textarea/main/README.md"
+tags = ["cli"]
+category = "Other"
+license = "MIT"
+
+[[installs]]
+type = "pipx"
+package = "textual-textarea"

@@ -1,0 +1,12 @@
+name = "bubbleterm"
+description = "Headless, embeddable ANSI terminal emulator in Go with a Bubble Tea-compatible rendering layer for building TUIs"
+author = "taigrr"
+homepage = "https://github.com/taigrr/bubbleterm"
+readme = "https://raw.githubusercontent.com/taigrr/bubbleterm/master/README.md"
+tags = ["tui"]
+category = "Developer tools"
+license = "0BSD"
+
+[[installs]]
+type = "go"
+package = "github.com/taigrr/bubbleterm@latest"

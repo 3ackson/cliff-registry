@@ -1,0 +1,12 @@
+name = "carn"
+description = "Terminal UI to archive, search, and resume your Claude and Codex coding sessions"
+author = "rkuska"
+homepage = "https://github.com/rkuska/carn"
+readme = "https://raw.githubusercontent.com/rkuska/carn/main/README.md"
+tags = ["cli"]
+category = "AI tools"
+license = "GPL-3.0"
+
+[[installs]]
+type = "go"
+package = "github.com/rkuska/carn@latest"

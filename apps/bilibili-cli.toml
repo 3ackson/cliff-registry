@@ -1,0 +1,12 @@
+name = "bilibili-cli"
+description = "A CLI for Bilibili — browse videos, users, search, and feeds from the terminal"
+author = "jackwener"
+homepage = "https://github.com/jackwener/bilibili-cli"
+readme = "https://raw.githubusercontent.com/jackwener/bilibili-cli/main/README.md"
+tags = ["cli"]
+category = "Music & media"
+license = "APACHE-2.0"
+
+[[installs]]
+type = "pipx"
+package = "bilibili-cli"

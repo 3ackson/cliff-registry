@@ -1,0 +1,12 @@
+name = "tropt"
+description = "An extensive toolbox for textual trigger optimization"
+author = "matanbt"
+homepage = "https://github.com/matanbt/TROPT"
+readme = "https://raw.githubusercontent.com/matanbt/TROPT/main/README.md"
+tags = ["cli"]
+category = "Other"
+license = "MIT"
+
+[[installs]]
+type = "pipx"
+package = "TROPT"

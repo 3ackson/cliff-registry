@@ -1,0 +1,12 @@
+name = "cargo-fuzz"
+description = "Command line helpers for fuzzing"
+author = "rust-fuzz"
+homepage = "https://github.com/rust-fuzz/cargo-fuzz"
+readme = "https://raw.githubusercontent.com/rust-fuzz/cargo-fuzz/main/README.md"
+tags = ["cli"]
+category = "Shell utilities"
+license = "APACHE-2.0"
+
+[[installs]]
+type = "cargo"
+package = "cargo-fuzz"

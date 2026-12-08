@@ -1,0 +1,12 @@
+name = "dataframe-textual"
+description = "A powerful, interactive TUI for CSV/TSV/Excel/Parquet/JSON/NDJSON/Vortex built with Python, Polars, and Textual. Insp..."
+author = "need47"
+homepage = "https://github.com/need47/dataframe-textual"
+readme = "https://raw.githubusercontent.com/need47/dataframe-textual/main/README.md"
+tags = ["cli"]
+category = "Data tools"
+license = "MIT"
+
+[[installs]]
+type = "pipx"
+package = "dataframe-textual"

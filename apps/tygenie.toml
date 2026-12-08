@@ -1,0 +1,12 @@
+name = "tygenie"
+description = "Terminal UI for Opsgenie"
+author = "ovh"
+homepage = "https://github.com/ovh/tygenie"
+readme = "https://raw.githubusercontent.com/ovh/tygenie/master/README.md"
+tags = ["cli"]
+category = "Shell utilities"
+license = "OTHER"
+
+[[installs]]
+type = "pipx"
+package = "tygenie"

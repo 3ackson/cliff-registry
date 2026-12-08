@@ -1,0 +1,12 @@
+name = "textual-tty"
+description = "A pure python terminal for textual"
+author = "ttygroup"
+homepage = "https://github.com/ttygroup/textual-tty"
+readme = "https://raw.githubusercontent.com/ttygroup/textual-tty/master/README.md"
+tags = ["cli"]
+category = "Shell utilities"
+license = "OTHER"
+
+[[installs]]
+type = "pipx"
+package = "textual-tty"

@@ -1,0 +1,12 @@
+name = "noname"
+description = "Terminal UI (TUI) for Claude Code, written in Rust: themes, animated backgrounds, image paste, background tasks and s..."
+author = "noname-tools"
+homepage = "https://github.com/noname-tools/noname"
+readme = "https://raw.githubusercontent.com/noname-tools/noname/main/README.md"
+tags = ["cli"]
+category = "Music & media"
+license = "AGPL-3.0"
+
+[[installs]]
+type = "cargo"
+package = "noname"

@@ -1,0 +1,12 @@
+name = "dosctl"
+description = "A command-line tool to manage and play DOS games via DOSBox"
+author = "xesco"
+homepage = "https://github.com/xesco/dosctl"
+readme = "https://raw.githubusercontent.com/xesco/dosctl/main/README.md"
+tags = ["cli"]
+category = "Games"
+license = "MIT"
+
+[[installs]]
+type = "pipx"
+package = "dosctl"

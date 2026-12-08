@@ -1,0 +1,12 @@
+name = "asak"
+description = "A cross-platform audio recording/playback CLI tool with TUI, written in Rust."
+author = "chaosprint"
+homepage = "https://github.com/chaosprint/asak"
+readme = "https://raw.githubusercontent.com/chaosprint/asak/main/README.md"
+tags = ["cli"]
+category = "Music & media"
+license = "MIT"
+
+[[installs]]
+type = "cargo"
+package = "asak"

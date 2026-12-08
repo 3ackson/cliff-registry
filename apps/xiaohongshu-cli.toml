@@ -1,0 +1,11 @@
+name = "xiaohongshu-cli"
+description = "A CLI for Xiaohongshu (小红书) — search, read, interact via reverse-engineered API"
+author = "jackwener"
+homepage = "https://github.com/jackwener/xiaohongshu-cli"
+readme = "https://raw.githubusercontent.com/jackwener/xiaohongshu-cli/main/README.md"
+tags = ["cli"]
+category = "HTTP clients"
+
+[[installs]]
+type = "pipx"
+package = "xiaohongshu-cli"

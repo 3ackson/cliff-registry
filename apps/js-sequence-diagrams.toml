@@ -1,0 +1,12 @@
+name = "js-sequence-diagrams"
+description = "Draws simple SVG sequence diagrams from textual representation of the diagram"
+author = "bramp"
+homepage = "https://github.com/bramp/js-sequence-diagrams"
+readme = "https://raw.githubusercontent.com/bramp/js-sequence-diagrams/main/README.md"
+tags = ["cli"]
+category = "DevOps"
+license = "BSD-2-CLAUSE"
+
+[[installs]]
+type = "npm"
+package = "js-sequence-diagrams"

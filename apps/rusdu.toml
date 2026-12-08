@@ -1,0 +1,12 @@
+name = "rusdu"
+description = "A modern, fast, and feature-complete Rust rewrite of the classic ncdu (NCurses Disk Usage) analyzer."
+author = "SV-stark"
+homepage = "https://github.com/SV-stark/rusdu"
+readme = "https://raw.githubusercontent.com/SV-stark/rusdu/main/README.md"
+tags = ["cli"]
+category = "File management"
+license = "MIT"
+
+[[installs]]
+type = "cargo"
+package = "rusdu"

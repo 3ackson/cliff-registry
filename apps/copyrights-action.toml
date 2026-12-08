@@ -1,0 +1,12 @@
+name = "copyrights-action"
+description = "Check the presence of copyright notices in all textual source-code files"
+author = "yegor256"
+homepage = "https://github.com/yegor256/copyrights-action"
+readme = "https://raw.githubusercontent.com/yegor256/copyrights-action/master/README.md"
+tags = ["cli"]
+category = "File management"
+license = "MIT"
+
+[[installs]]
+type = "npm"
+package = "copyrights-action"

@@ -1,0 +1,12 @@
+name = "textchat"
+description = "TUI IRC client written in python, powered by textual"
+author = "rmblau"
+homepage = "https://github.com/rmblau/textchat"
+readme = "https://raw.githubusercontent.com/rmblau/textchat/develop/README.md"
+tags = ["cli"]
+category = "Other"
+license = "MIT"
+
+[[installs]]
+type = "pipx"
+package = "textchat"

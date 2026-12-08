@@ -1,0 +1,12 @@
+name = "h5forest"
+description = "A terminal UI for exploring HDF5 files: browse, inspect, search and plot without leaving the terminal"
+author = "WillJRoper"
+homepage = "https://github.com/WillJRoper/h5forest"
+readme = "https://raw.githubusercontent.com/WillJRoper/h5forest/main/README.md"
+tags = ["cli"]
+category = "File management"
+license = "GPL-3.0"
+
+[[installs]]
+type = "pipx"
+package = "h5forest"

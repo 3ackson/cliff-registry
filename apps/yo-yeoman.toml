@@ -1,0 +1,12 @@
+name = "yo-yeoman"
+description = "CLI tool for running Yeoman generators"
+author = "yeoman"
+homepage = "https://github.com/yeoman/yo"
+readme = "https://raw.githubusercontent.com/yeoman/yo/main/README.md"
+tags = ["cli"]
+category = "Other"
+license = "BSD-2-CLAUSE"
+
+[[installs]]
+type = "npm"
+package = "yo"

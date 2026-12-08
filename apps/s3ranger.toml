@@ -1,0 +1,12 @@
+name = "s3ranger"
+description = "A terminal-based user interface for browsing and managing AWS S3 buckets and objects. Built with Python and Textual..."
+author = "Sharashchandra"
+homepage = "https://github.com/Sharashchandra/s3ranger"
+readme = "https://raw.githubusercontent.com/Sharashchandra/s3ranger/develop/README.md"
+tags = ["cli"]
+category = "DevOps"
+license = "APACHE-2.0"
+
+[[installs]]
+type = "pipx"
+package = "s3ranger"

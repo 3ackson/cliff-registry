@@ -1,0 +1,11 @@
+name = "gtoolkit"
+description = "Modern Terminal UI toolkit (ID/EN) for Google Play Billing 9.1.0 multi-line subscription workflow with MuMu Player AD..."
+author = "xDiego1st"
+homepage = "https://github.com/xDiego1st/GToolKit"
+readme = "https://raw.githubusercontent.com/xDiego1st/GToolKit/main/README.md"
+tags = ["cli"]
+category = "Productivity"
+
+[[installs]]
+type = "pipx"
+package = "GToolKit"

@@ -1,0 +1,12 @@
+name = "macup"
+description = "Fast, DAG-parallel, autonomous macOS update orchestrator with a unified Bubble Tea terminal shell"
+author = "HMarzban"
+homepage = "https://github.com/HMarzban/macup"
+readme = "https://raw.githubusercontent.com/HMarzban/macup/main/README.md"
+tags = ["cli"]
+category = "Shell utilities"
+license = "MIT"
+
+[[installs]]
+type = "go"
+package = "github.com/HMarzban/macup@latest"

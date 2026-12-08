@@ -1,0 +1,12 @@
+name = "tui-vercel-labs"
+description = "Fast terminal apps in TypeScript, compiled to native"
+author = "vercel-labs"
+homepage = "https://github.com/vercel-labs/tui"
+readme = "https://raw.githubusercontent.com/vercel-labs/tui/main/README.md"
+tags = ["cli"]
+category = "Shell utilities"
+license = "APACHE-2.0"
+
+[[installs]]
+type = "npm"
+package = "tui"

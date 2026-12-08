@@ -1,0 +1,12 @@
+name = "chroma"
+description = "Colors for your terminal app"
+author = "v3rse"
+homepage = "https://github.com/v3rse/chroma"
+readme = "https://raw.githubusercontent.com/v3rse/chroma/master/README.md"
+tags = ["cli"]
+category = "Shell utilities"
+license = "MIT"
+
+[[installs]]
+type = "npm"
+package = "chroma"

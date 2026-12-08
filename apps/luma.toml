@@ -1,0 +1,12 @@
+name = "luma"
+description = "A command line tool for installing, updating, and managing Luanti mods, games, and texture packs."
+author = "luanti-org"
+homepage = "https://github.com/luanti-org/luma"
+readme = "https://raw.githubusercontent.com/luanti-org/luma/main/README.md"
+tags = ["cli"]
+category = "Games"
+license = "MIT"
+
+[[installs]]
+type = "go"
+package = "github.com/luanti-org/luma@latest"

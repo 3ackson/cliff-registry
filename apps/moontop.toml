@@ -1,0 +1,12 @@
+name = "moontop"
+description = "A terminal UI for Moonraker / Klipper 3D printers, written in Go using Bubbletea."
+author = "justinh-rahb"
+homepage = "https://github.com/justinh-rahb/moontop"
+readme = "https://raw.githubusercontent.com/justinh-rahb/moontop/main/README.md"
+tags = ["cli"]
+category = "Monitoring"
+license = "MIT"
+
+[[installs]]
+type = "go"
+package = "github.com/justinh-rahb/moontop@latest"

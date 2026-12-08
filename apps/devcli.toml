@@ -1,0 +1,12 @@
+name = "devcli"
+description = "A command line tool to create command line tools."
+author = "mvaltas"
+homepage = "https://github.com/mvaltas/devcli"
+readme = "https://raw.githubusercontent.com/mvaltas/devcli/main/README.md"
+tags = ["cli"]
+category = "Shell utilities"
+license = "MIT"
+
+[[installs]]
+type = "pipx"
+package = "devcli"

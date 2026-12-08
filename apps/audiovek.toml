@@ -1,0 +1,12 @@
+name = "audiovek"
+description = "AudioVek: desktop app, command-line tool and Rust library for Bose Bluetooth headphones and speakers on Linux. Not af..."
+author = "airvzxf"
+homepage = "https://github.com/airvzxf/audiovek"
+readme = "https://raw.githubusercontent.com/airvzxf/audiovek/main/README.md"
+tags = ["cli"]
+category = "Music & media"
+license = "AGPL-3.0"
+
+[[installs]]
+type = "cargo"
+package = "audiovek"

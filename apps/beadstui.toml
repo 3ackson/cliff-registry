@@ -1,0 +1,12 @@
+name = "beadstui"
+description = "Terminal UI for beads. No longer in active development: its successor, se, is in the works."
+author = "seanmartinsmith"
+homepage = "https://github.com/seanmartinsmith/beadstui"
+readme = "https://raw.githubusercontent.com/seanmartinsmith/beadstui/main/README.md"
+tags = ["cli"]
+category = "Shell utilities"
+license = "OTHER"
+
+[[installs]]
+type = "go"
+package = "github.com/seanmartinsmith/beadstui@latest"

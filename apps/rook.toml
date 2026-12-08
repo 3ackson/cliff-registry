@@ -1,0 +1,12 @@
+name = "rook"
+description = "Run things on all your machines from one place: a web dashboard, a terminal UI, or any AI agent that speaks MCP. Self..."
+author = "Bake-Ware"
+homepage = "https://github.com/Bake-Ware/rook"
+readme = "https://raw.githubusercontent.com/Bake-Ware/rook/master/README.md"
+tags = ["cli"]
+category = "AI tools"
+license = "APACHE-2.0"
+
+[[installs]]
+type = "pipx"
+package = "rook"

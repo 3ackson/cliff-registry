@@ -1,0 +1,11 @@
+name = "bubblings"
+description = "Learn Bubbletea by fixing errors 🧋️"
+author = "andrinoff"
+homepage = "https://github.com/andrinoff/bubblings"
+readme = "https://raw.githubusercontent.com/andrinoff/bubblings/main/README.md"
+tags = ["cli"]
+category = "Other"
+
+[[installs]]
+type = "go"
+package = "github.com/andrinoff/bubblings@latest"

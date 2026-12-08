@@ -1,0 +1,12 @@
+name = "cli-ever-co"
+description = "Ever® CLI (command-line tool)"
+author = "ever-co"
+homepage = "https://github.com/ever-co/cli"
+readme = "https://raw.githubusercontent.com/ever-co/cli/develop/README.md"
+tags = ["cli"]
+category = "Shell utilities"
+license = "OTHER"
+
+[[installs]]
+type = "cargo"
+package = "cli"

@@ -1,0 +1,12 @@
+name = "amqcli"
+description = "A powerful Terminal UI (TUI) client for managing and monitoring Apache ActiveMQ."
+author = "xvlet"
+homepage = "https://github.com/xvlet/amqcli"
+readme = "https://raw.githubusercontent.com/xvlet/amqcli/master/README.md"
+tags = ["tui"]
+category = "Monitoring"
+license = "MIT"
+
+[[installs]]
+type = "go"
+package = "github.com/xvlet/amqcli@latest"
