@@ -9,4 +9,4 @@ license = "OTHER"
 
 [[installs]]
 type = "go"
-package = "github.com/livekit/livekit-cli/v2@latest"
+package = "github.com/livekit/livekit-cli/v3/v2@latest"

@@ -9,4 +9,4 @@ license = "MIT"
 
 [[installs]]
 type = "go"
-package = "github.com/crittylabs/critty/v2@latest"
+package = "github.com/crittylabs/critty/v3/v2@latest"
