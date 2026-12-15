@@ -1,0 +1,11 @@
+name = "docker-optimizer"
+description = "The gurobi/optimizer image provides a base Docker image for building applications using any of the supported APIs (C..."
+author = "Gurobi"
+homepage = "https://github.com/Gurobi/docker-optimizer"
+readme = "https://raw.githubusercontent.com/Gurobi/docker-optimizer/master/README.md"
+tags = ["cli"]
+category = "Music & media"
+
+[[installs]]
+type = "pipx"
+package = "docker-optimizer"

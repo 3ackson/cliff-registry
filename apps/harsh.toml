@@ -1,0 +1,12 @@
+name = "harsh"
+description = "Habit tracking for geeks. A minimalist, command line tool for tracking, understanding, and forging your habits."
+author = "wakatara"
+homepage = "https://github.com/wakatara/harsh"
+readme = "https://raw.githubusercontent.com/wakatara/harsh/master/README.md"
+tags = ["cli"]
+category = "Shell utilities"
+license = "MIT"
+
+[[installs]]
+type = "go"
+package = "github.com/wakatara/harsh@latest"

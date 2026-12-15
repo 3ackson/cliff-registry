@@ -1,0 +1,12 @@
+name = "pdfxz"
+description = "A terminal UI and CLI for compressing PDF files with Ghostscript."
+author = "amyrhexa"
+homepage = "https://github.com/amyrhexa/pdfxz"
+readme = "https://raw.githubusercontent.com/amyrhexa/pdfxz/main/README.md"
+tags = ["cli"]
+category = "File management"
+license = "MIT"
+
+[[installs]]
+type = "pipx"
+package = "pdfxz"

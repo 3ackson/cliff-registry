@@ -1,0 +1,12 @@
+name = "ltop"
+description = "a TUI top monitor focus on local net/disk IO"
+author = "uMaj35ty"
+homepage = "https://github.com/uMaj35ty/ltop"
+readme = "https://raw.githubusercontent.com/uMaj35ty/ltop/master/README.md"
+tags = ["cli"]
+category = "Monitoring"
+license = "MIT"
+
+[[installs]]
+type = "cargo"
+package = "ltop"

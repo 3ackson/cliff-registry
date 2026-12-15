@@ -1,0 +1,12 @@
+name = "mobilerun"
+description = "Open-source mobile automation framework for Android and iOS. Use Python, the CLI, or MCP to control local devices and..."
+author = "droidrun"
+homepage = "https://github.com/droidrun/mobilerun"
+readme = "https://raw.githubusercontent.com/droidrun/mobilerun/main/README.md"
+tags = ["cli"]
+category = "Productivity"
+license = "MIT"
+
+[[installs]]
+type = "pipx"
+package = "mobilerun"

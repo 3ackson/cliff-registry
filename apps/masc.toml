@@ -1,0 +1,12 @@
+name = "masc"
+description = "Build browser applications in Go using The Elm Architecture (crossbreed of bubble tea and vecty)"
+author = "octoberswimmer"
+homepage = "https://github.com/octoberswimmer/masc"
+readme = "https://raw.githubusercontent.com/octoberswimmer/masc/main/README.md"
+tags = ["cli"]
+category = "Productivity"
+license = "OTHER"
+
+[[installs]]
+type = "go"
+package = "github.com/octoberswimmer/masc@latest"

@@ -1,0 +1,12 @@
+name = "openai-cli"
+description = "Install and use the official OpenAI command-line tool for Responses, structured outputs, images, speech, and shell wo..."
+author = "openai"
+homepage = "https://github.com/openai/openai-cli"
+readme = "https://raw.githubusercontent.com/openai/openai-cli/main/README.md"
+tags = ["cli"]
+category = "Shell utilities"
+license = "APACHE-2.0"
+
+[[installs]]
+type = "go"
+package = "github.com/openai/openai-cli@latest"

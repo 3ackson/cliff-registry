@@ -1,0 +1,12 @@
+name = "awx-tui"
+description = "A Textual User Interface for AWX"
+author = "ansible-community"
+homepage = "https://github.com/ansible-community/awx-tui"
+readme = "https://raw.githubusercontent.com/ansible-community/awx-tui/devel/README.md"
+tags = ["cli"]
+category = "Other"
+license = "OTHER"
+
+[[installs]]
+type = "pipx"
+package = "awx-tui"

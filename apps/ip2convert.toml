@@ -1,0 +1,12 @@
+name = "ip2convert"
+description = "This Go command line tool enables user to convert the IP2Location CSV into the MMDB format."
+author = "ip2location"
+homepage = "https://github.com/ip2location/ip2convert"
+readme = "https://raw.githubusercontent.com/ip2location/ip2convert/main/README.md"
+tags = ["cli"]
+category = "Databases"
+license = "MIT"
+
+[[installs]]
+type = "go"
+package = "github.com/ip2location/ip2convert/v2@latest"

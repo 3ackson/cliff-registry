@@ -1,0 +1,12 @@
+name = "apcacli"
+description = "A command line tool for trading stocks on Alpaca (alpaca.markets)."
+author = "d-e-s-o"
+homepage = "https://github.com/d-e-s-o/apcacli"
+readme = "https://raw.githubusercontent.com/d-e-s-o/apcacli/main/README.md"
+tags = ["cli"]
+category = "Shell utilities"
+license = "GPL-3.0"
+
+[[installs]]
+type = "cargo"
+package = "apcacli"

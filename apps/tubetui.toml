@@ -1,0 +1,12 @@
+name = "tubetui"
+description = "YouTube and your local videos & music in the terminal (Rust + ratatui + mpv): tabs, video embedded in kitty, subscrip..."
+author = "polblancoo"
+homepage = "https://github.com/polblancoo/tubetui"
+readme = "https://raw.githubusercontent.com/polblancoo/tubetui/main/README.md"
+tags = ["cli"]
+category = "Music & media"
+license = "AGPL-3.0"
+
+[[installs]]
+type = "cargo"
+package = "tubetui"

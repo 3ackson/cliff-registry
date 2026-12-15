@@ -1,0 +1,12 @@
+name = "finish-it"
+description = "Terminal app for tracking progress on books, courses and recurring habits, stored in SQLite"
+author = "nullscry"
+homepage = "https://github.com/nullscry/finish-it"
+readme = "https://raw.githubusercontent.com/nullscry/finish-it/main/README.md"
+tags = ["cli"]
+category = "Databases"
+license = "APACHE-2.0"
+
+[[installs]]
+type = "cargo"
+package = "finish-it"

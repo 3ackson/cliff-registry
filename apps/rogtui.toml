@@ -1,0 +1,11 @@
+name = "rogtui"
+description = "Minimal, fast, hardware-direct Ratatui TUI for ASUS ROG and TUF gaming laptops"
+author = "kmanisk"
+homepage = "https://github.com/kmanisk/rogtui"
+readme = "https://raw.githubusercontent.com/kmanisk/rogtui/main/README.md"
+tags = ["cli"]
+category = "Monitoring"
+
+[[installs]]
+type = "cargo"
+package = "rogtui"

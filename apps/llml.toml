@@ -1,0 +1,12 @@
+name = "llml"
+description = "Terminal UI for discovering local GGUF and safetensors models, detecting llama.cpp or vLLM runtimes, and launching th..."
+author = "flyingnobita"
+homepage = "https://github.com/flyingnobita/llml"
+readme = "https://raw.githubusercontent.com/flyingnobita/llml/main/README.md"
+tags = ["cli"]
+category = "AI tools"
+license = "MIT"
+
+[[installs]]
+type = "go"
+package = "github.com/flyingnobita/llml@latest"

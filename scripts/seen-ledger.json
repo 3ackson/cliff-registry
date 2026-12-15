@@ -245,6 +245,13 @@
       "last_seen": "2026-07-27",
       "reason": "package-not-published:cargo:meteo-tui"
     },
+    "17hwliao/table-card": {
+      "decision": "rejected",
+      "first_seen": "2026-12-15",
+      "install_type": "",
+      "last_seen": "2026-12-15",
+      "reason": "go-module-unverified"
+    },
     "18534516725/llm-api-setup-guides": {
       "decision": "rejected",
       "first_seen": "2026-09-07",
@@ -349,6 +356,13 @@
       "install_type": "",
       "last_seen": "2026-10-05",
       "reason": "category-deny:mcp server"
+    },
+    "23blocks-os/ai-maestro": {
+      "decision": "rejected",
+      "first_seen": "2026-12-15",
+      "install_type": "",
+      "last_seen": "2026-12-15",
+      "reason": "no-runnable-cli-tui-signal"
     },
     "24karatau/openhub": {
       "decision": "rejected",
@@ -503,6 +517,13 @@
       "install_type": "cargo",
       "last_seen": "2026-07-06",
       "reason": "ok"
+    },
+    "51bodila/all-uncensored-ai": {
+      "decision": "rejected",
+      "first_seen": "2026-12-15",
+      "install_type": "",
+      "last_seen": "2026-12-15",
+      "reason": "no-runnable-cli-tui-signal"
     },
     "5c0/metropolis": {
       "decision": "accepted",
@@ -1211,6 +1232,13 @@
       "last_seen": "2026-06-08",
       "reason": "no-tui-signal"
     },
+    "adam0307a/freemux": {
+      "decision": "rejected",
+      "first_seen": "2026-12-15",
+      "install_type": "",
+      "last_seen": "2026-12-15",
+      "reason": "category-deny:mcp server"
+    },
     "adamabdelhamed/powerargs": {
       "decision": "rejected",
       "first_seen": "2026-08-03",
@@ -1820,6 +1848,13 @@
       "last_seen": "2026-06-22",
       "reason": "no-runnable-cli-tui-signal"
     },
+    "agmonetti/lazyteams": {
+      "decision": "accepted",
+      "first_seen": "2026-12-15",
+      "install_type": "go",
+      "last_seen": "2026-12-15",
+      "reason": "ok"
+    },
     "agoraio/skills": {
       "decision": "rejected",
       "first_seen": "2026-05-25",
@@ -1945,6 +1980,13 @@
       "install_type": "",
       "last_seen": "2026-05-20",
       "reason": "no-runnable-cli-tui-signal"
+    },
+    "ai-agent-manager/agent-manager": {
+      "decision": "rejected",
+      "first_seen": "2026-12-15",
+      "install_type": "",
+      "last_seen": "2026-12-15",
+      "reason": "category-deny:agent skill"
     },
     "ai-dashboad/flutter-skill": {
       "decision": "rejected",
@@ -2961,6 +3003,13 @@
       "last_seen": "2026-10-26",
       "reason": "package-not-published:pipx:genpark-multimodal-pdf-figure-caption-aligner-skill"
     },
+    "alpkeskin/mosint": {
+      "decision": "rejected",
+      "first_seen": "2026-12-15",
+      "install_type": "",
+      "last_seen": "2026-12-15",
+      "reason": "category-deny:mcp server"
+    },
     "alsmrqs/game-tetris": {
       "decision": "rejected",
       "first_seen": "2026-05-20",
@@ -3276,6 +3325,13 @@
       "last_seen": "2026-06-01",
       "reason": "category-deny:mcp server"
     },
+    "amyrhexa/pdfxz": {
+      "decision": "accepted",
+      "first_seen": "2026-12-15",
+      "install_type": "pipx",
+      "last_seen": "2026-12-15",
+      "reason": "ok"
+    },
     "amys94fr/snap2link": {
       "decision": "rejected",
       "first_seen": "2026-08-03",
@@ -3443,6 +3499,13 @@
       "install_type": "unknown",
       "last_seen": "2026-05-04",
       "reason": "no-install-mapping"
+    },
+    "andrew-babo/muse4ai": {
+      "decision": "rejected",
+      "first_seen": "2026-12-15",
+      "install_type": "npm",
+      "last_seen": "2026-12-15",
+      "reason": "package-not-published:npm:muse4ai"
     },
     "andrewcourtice/ripl": {
       "decision": "rejected",
@@ -3675,6 +3738,13 @@
       "last_seen": "2026-12-01",
       "reason": "category-deny:mcp server"
     },
+    "anime123450/anime-sh": {
+      "decision": "accepted",
+      "first_seen": "2026-12-15",
+      "install_type": "pipx",
+      "last_seen": "2026-12-15",
+      "reason": "ok"
+    },
     "animerrill/snek": {
       "decision": "rejected",
       "first_seen": "2026-05-20",
@@ -3835,6 +3905,13 @@
       "install_type": "",
       "last_seen": "2026-05-20",
       "reason": "no-runnable-cli-tui-signal"
+    },
+    "ansible-community/awx-tui": {
+      "decision": "accepted",
+      "first_seen": "2026-12-15",
+      "install_type": "pipx",
+      "last_seen": "2026-12-15",
+      "reason": "ok"
     },
     "ansible/ansible-navigator": {
       "decision": "accepted",
@@ -4178,6 +4255,13 @@
       "install_type": "",
       "last_seen": "2026-09-21",
       "reason": "category-deny:mcp server"
+    },
+    "apoclyps/deps": {
+      "decision": "accepted",
+      "first_seen": "2026-12-15",
+      "install_type": "pipx",
+      "last_seen": "2026-12-15",
+      "reason": "ok"
     },
     "apoclyps/reviews": {
       "decision": "deferred",
@@ -6489,6 +6573,13 @@
       "last_seen": "2026-06-08",
       "reason": "ok"
     },
+    "beejmaxx/awesome-rex": {
+      "decision": "rejected",
+      "first_seen": "2026-12-15",
+      "install_type": "",
+      "last_seen": "2026-12-15",
+      "reason": "name-pattern:(^|/)awesome[-_]"
+    },
     "beenuar/aisoc": {
       "decision": "rejected",
       "first_seen": "2026-09-28",
@@ -6663,6 +6754,13 @@
       "install_type": "",
       "last_seen": "2026-08-03",
       "reason": "no-runnable-cli-tui-signal"
+    },
+    "bepposax/minesweeper-tui": {
+      "decision": "rejected",
+      "first_seen": "2026-12-15",
+      "install_type": "unknown",
+      "last_seen": "2026-12-15",
+      "reason": "no-install-mapping"
     },
     "bercribe/karatui": {
       "decision": "rejected",
@@ -7082,6 +7180,13 @@
       "first_seen": "2026-12-01",
       "install_type": "pipx",
       "last_seen": "2026-12-01",
+      "reason": "ok"
+    },
+    "birdayz/kaf": {
+      "decision": "accepted",
+      "first_seen": "2026-12-15",
+      "install_type": "cargo",
+      "last_seen": "2026-12-15",
       "reason": "ok"
     },
     "bit-team/backintime": {
@@ -7700,6 +7805,13 @@
       "last_seen": "2026-06-08",
       "reason": "no-runnable-cli-tui-signal"
     },
+    "bporter816/aws-tui": {
+      "decision": "accepted",
+      "first_seen": "2026-12-15",
+      "install_type": "go",
+      "last_seen": "2026-12-15",
+      "reason": "ok"
+    },
     "bpython/bpython": {
       "decision": "accepted",
       "first_seen": "2026-05-20",
@@ -7762,6 +7874,13 @@
       "install_type": "unknown",
       "last_seen": "2026-11-16",
       "reason": "no-install-mapping"
+    },
+    "bramvanroy/spacy-conll": {
+      "decision": "accepted",
+      "first_seen": "2026-12-15",
+      "install_type": "pipx",
+      "last_seen": "2026-12-15",
+      "reason": "ok"
     },
     "bramvanroy/spacy_conll": {
       "decision": "accepted",
@@ -8309,6 +8428,13 @@
       "last_seen": "2026-08-03",
       "reason": "no-runnable-cli-tui-signal"
     },
+    "butter-creatives/wrap-anything": {
+      "decision": "rejected",
+      "first_seen": "2026-12-15",
+      "install_type": "",
+      "last_seen": "2026-12-15",
+      "reason": "category-deny:agent skill"
+    },
     "buyukakyuz/install-nothing": {
       "decision": "rejected",
       "first_seen": "2026-05-18",
@@ -8378,6 +8504,13 @@
       "install_type": "",
       "last_seen": "2026-09-14",
       "reason": "go-module-unverified"
+    },
+    "byvfx/go-notion-md-sync": {
+      "decision": "accepted",
+      "first_seen": "2026-12-15",
+      "install_type": "go",
+      "last_seen": "2026-12-15",
+      "reason": "ok"
     },
     "c-bata/go-prompt": {
       "decision": "rejected",
@@ -8524,6 +8657,13 @@
       "first_seen": "2026-05-18",
       "install_type": "",
       "last_seen": "2026-05-18",
+      "reason": "category-deny:agent skill"
+    },
+    "caliber-labs/ai-setup": {
+      "decision": "rejected",
+      "first_seen": "2026-12-15",
+      "install_type": "",
+      "last_seen": "2026-12-15",
       "reason": "category-deny:agent skill"
     },
     "callahat/ascii_game": {
@@ -8995,6 +9135,13 @@
       "last_seen": "2026-05-20",
       "reason": "no-runnable-cli-tui-signal"
     },
+    "ceejbot/tomato": {
+      "decision": "accepted",
+      "first_seen": "2026-12-15",
+      "install_type": "cargo",
+      "last_seen": "2026-12-15",
+      "reason": "ok"
+    },
     "ceetee91/ncradio": {
       "decision": "rejected",
       "first_seen": "2026-06-01",
@@ -9042,6 +9189,13 @@
       "first_seen": "2026-05-25",
       "install_type": "npm",
       "last_seen": "2026-05-25",
+      "reason": "ok"
+    },
+    "cesarferreira/ram": {
+      "decision": "accepted",
+      "first_seen": "2026-12-15",
+      "install_type": "cargo",
+      "last_seen": "2026-12-15",
       "reason": "ok"
     },
     "cesarferreira/stax": {
@@ -10493,6 +10647,13 @@
       "last_seen": "2026-12-08",
       "reason": "no-runnable-cli-tui-signal"
     },
+    "clipy-recorder/clipy-mcp": {
+      "decision": "rejected",
+      "first_seen": "2026-12-15",
+      "install_type": "",
+      "last_seen": "2026-12-15",
+      "reason": "category-deny:mcp server"
+    },
     "clipy/clipy": {
       "decision": "rejected",
       "first_seen": "2026-08-03",
@@ -10640,6 +10801,13 @@
       "last_seen": "2026-05-20",
       "reason": "package-not-published:cargo:gwaspeek"
     },
+    "cloveric/tarobird": {
+      "decision": "rejected",
+      "first_seen": "2026-12-15",
+      "install_type": "",
+      "last_seen": "2026-12-15",
+      "reason": "no-runnable-cli-tui-signal"
+    },
     "clowcay/wayland-terminal": {
       "decision": "rejected",
       "first_seen": "2026-05-20",
@@ -10702,6 +10870,13 @@
       "install_type": "unknown",
       "last_seen": "2026-05-20",
       "reason": "no-install-mapping"
+    },
+    "cmdcolin/fml9000": {
+      "decision": "rejected",
+      "first_seen": "2026-12-15",
+      "install_type": "cargo",
+      "last_seen": "2026-12-15",
+      "reason": "package-not-published:cargo:fml9000"
     },
     "cmspeedrunner/rooshk": {
       "decision": "rejected",
@@ -10891,6 +11066,13 @@
       "install_type": "cargo",
       "last_seen": "2026-08-03",
       "reason": "package-not-published:cargo:codeseek"
+    },
+    "codebuffai/freebuff": {
+      "decision": "accepted",
+      "first_seen": "2026-12-15",
+      "install_type": "npm",
+      "last_seen": "2026-12-15",
+      "reason": "ok"
     },
     "codecast-sh/codecast": {
       "decision": "rejected",
@@ -11928,6 +12110,13 @@
       "last_seen": "2026-05-04",
       "reason": "max-new-cap"
     },
+    "crossthread-ca/firstscan": {
+      "decision": "rejected",
+      "first_seen": "2026-12-15",
+      "install_type": "npm",
+      "last_seen": "2026-12-15",
+      "reason": "package-not-published:npm:firstscan"
+    },
     "crosswk/sayit": {
       "decision": "rejected",
       "first_seen": "2026-08-17",
@@ -12446,6 +12635,13 @@
       "last_seen": "2026-05-20",
       "reason": "no-runnable-cli-tui-signal"
     },
+    "d-e-s-o/apcacli": {
+      "decision": "accepted",
+      "first_seen": "2026-12-15",
+      "install_type": "cargo",
+      "last_seen": "2026-12-15",
+      "reason": "ok"
+    },
     "d-e-s-o/nitrocli": {
       "decision": "accepted",
       "first_seen": "2026-10-12",
@@ -12726,6 +12922,13 @@
       "last_seen": "2026-06-01",
       "reason": "no-runnable-cli-tui-signal"
     },
+    "danda420/romtools": {
+      "decision": "accepted",
+      "first_seen": "2026-12-15",
+      "install_type": "pipx",
+      "last_seen": "2026-12-15",
+      "reason": "ok"
+    },
     "dandels/dmodman": {
       "decision": "rejected",
       "first_seen": "2026-08-31",
@@ -12971,6 +13174,13 @@
       "last_seen": "2026-05-20",
       "reason": "package-not-published:pipx:urwid-skeleton-app"
     },
+    "darknacho/webnovel-scraper-downloader": {
+      "decision": "rejected",
+      "first_seen": "2026-12-15",
+      "install_type": "npm",
+      "last_seen": "2026-12-15",
+      "reason": "package-not-published:npm:WebNovel-Scraper-Downloader"
+    },
     "darkroomengineering/satus": {
       "decision": "rejected",
       "first_seen": "2026-05-18",
@@ -13139,12 +13349,26 @@
       "last_seen": "2026-10-12",
       "reason": "package-not-published:pipx:PromptFLower_1.0"
     },
+    "dave1010/clipea": {
+      "decision": "rejected",
+      "first_seen": "2026-12-15",
+      "install_type": "pipx",
+      "last_seen": "2026-12-15",
+      "reason": "package-not-published:pipx:clipea"
+    },
     "davep/hike": {
       "decision": "rejected",
       "first_seen": "2026-06-22",
       "install_type": "",
       "last_seen": "2026-06-22",
       "reason": "no-runnable-cli-tui-signal"
+    },
+    "davep/textual-canvas": {
+      "decision": "accepted",
+      "first_seen": "2026-12-15",
+      "install_type": "pipx",
+      "last_seen": "2026-12-15",
+      "reason": "ok"
     },
     "davep/textual-enhanced": {
       "decision": "rejected",
@@ -14308,6 +14532,13 @@
       "last_seen": "2026-09-14",
       "reason": "no-runnable-cli-tui-signal"
     },
+    "dicseek/gemlatch": {
+      "decision": "rejected",
+      "first_seen": "2026-12-15",
+      "install_type": "",
+      "last_seen": "2026-12-15",
+      "reason": "no-runnable-cli-tui-signal"
+    },
     "diegohaz/generact": {
       "decision": "rejected",
       "first_seen": "2026-05-18",
@@ -14728,6 +14959,13 @@
       "last_seen": "2026-05-20",
       "reason": "package-not-published:cargo:simple-tui"
     },
+    "dmk/tui-dispatch": {
+      "decision": "accepted",
+      "first_seen": "2026-12-15",
+      "install_type": "cargo",
+      "last_seen": "2026-12-15",
+      "reason": "ok"
+    },
     "dmtrkovalenko/blendr": {
       "decision": "accepted",
       "first_seen": "2026-11-02",
@@ -14861,6 +15099,13 @@
       "last_seen": "2026-06-29",
       "reason": "ok"
     },
+    "doganarif/llmdog": {
+      "decision": "accepted",
+      "first_seen": "2026-12-15",
+      "install_type": "go",
+      "last_seen": "2026-12-15",
+      "reason": "ok"
+    },
     "doganarif/portfinder": {
       "decision": "accepted",
       "first_seen": "2026-06-29",
@@ -14973,6 +15218,13 @@
       "last_seen": "2026-05-04",
       "reason": "max-new-cap"
     },
+    "doorlessai/explainer-video": {
+      "decision": "rejected",
+      "first_seen": "2026-12-15",
+      "install_type": "",
+      "last_seen": "2026-12-15",
+      "reason": "no-runnable-cli-tui-signal"
+    },
     "doraemonkeys/claude-code-debug-mode": {
       "decision": "rejected",
       "first_seen": "2026-06-29",
@@ -14993,6 +15245,13 @@
       "install_type": "pipx",
       "last_seen": "2026-05-04",
       "reason": "package-not-published:pipx:claude-engineer"
+    },
+    "dorothybansal70/fontmake": {
+      "decision": "rejected",
+      "first_seen": "2026-12-15",
+      "install_type": "cargo",
+      "last_seen": "2026-12-15",
+      "reason": "package-not-published:cargo:fontmake"
     },
     "dos-2/oddshub": {
       "decision": "deferred",
@@ -15260,6 +15519,13 @@
       "last_seen": "2026-08-03",
       "reason": "no-runnable-cli-tui-signal"
     },
+    "droidrun/mobilerun": {
+      "decision": "accepted",
+      "first_seen": "2026-12-15",
+      "install_type": "pipx",
+      "last_seen": "2026-12-15",
+      "reason": "ok"
+    },
     "droidutility/droidutility": {
       "decision": "rejected",
       "first_seen": "2026-11-02",
@@ -15497,6 +15763,13 @@
       "install_type": "unknown",
       "last_seen": "2026-08-03",
       "reason": "no-install-mapping"
+    },
+    "durableprogramming/dprs": {
+      "decision": "accepted",
+      "first_seen": "2026-12-15",
+      "install_type": "cargo",
+      "last_seen": "2026-12-15",
+      "reason": "ok"
     },
     "durdraw/durdraw": {
       "decision": "rejected",
@@ -16219,6 +16492,13 @@
       "last_seen": "2026-10-19",
       "reason": "category-deny:agent skill"
     },
+    "el4cteo/fast-anything": {
+      "decision": "rejected",
+      "first_seen": "2026-12-15",
+      "install_type": "",
+      "last_seen": "2026-12-15",
+      "reason": "category-deny:mcp server"
+    },
     "el4cteo/roblox-skills": {
       "decision": "rejected",
       "first_seen": "2026-12-08",
@@ -16421,6 +16701,13 @@
       "install_type": "",
       "last_seen": "2026-11-02",
       "reason": "no-runnable-cli-tui-signal"
+    },
+    "elixir-mogrify/mogrify": {
+      "decision": "rejected",
+      "first_seen": "2026-12-15",
+      "install_type": "unknown",
+      "last_seen": "2026-12-15",
+      "reason": "no-install-mapping"
     },
     "elixir-vibe/cringe": {
       "decision": "rejected",
@@ -16758,6 +17045,13 @@
       "last_seen": "2026-07-20",
       "reason": "category-deny:agent skill"
     },
+    "enochcodes/dustoff": {
+      "decision": "rejected",
+      "first_seen": "2026-12-15",
+      "install_type": "cargo",
+      "last_seen": "2026-12-15",
+      "reason": "package-not-published:cargo:dustoff"
+    },
     "enquirer/enquirer": {
       "decision": "deferred",
       "first_seen": "2026-05-04",
@@ -16876,6 +17170,13 @@
       "install_type": "",
       "last_seen": "2026-06-08",
       "reason": "no-runnable-cli-tui-signal"
+    },
+    "epoko77-ai/im-not-ai": {
+      "decision": "rejected",
+      "first_seen": "2026-12-15",
+      "install_type": "pipx",
+      "last_seen": "2026-12-15",
+      "reason": "package-not-published:pipx:im-not-ai"
     },
     "eppie-io/eppie-cli": {
       "decision": "rejected",
@@ -17100,6 +17401,13 @@
       "install_type": "",
       "last_seen": "2026-06-01",
       "reason": "no-runnable-cli-tui-signal"
+    },
+    "eschatialabs/reevesagents": {
+      "decision": "accepted",
+      "first_seen": "2026-12-15",
+      "install_type": "npm",
+      "last_seen": "2026-12-15",
+      "reason": "ok"
     },
     "esengine/deepseek-reasonix": {
       "decision": "rejected",
@@ -18102,6 +18410,13 @@
       "last_seen": "2026-05-18",
       "reason": "no-install-mapping"
     },
+    "felinestatemachine/puzzletea": {
+      "decision": "accepted",
+      "first_seen": "2026-12-15",
+      "install_type": "go",
+      "last_seen": "2026-12-15",
+      "reason": "ok"
+    },
     "felipeagc/sf": {
       "decision": "rejected",
       "first_seen": "2026-05-20",
@@ -18241,6 +18556,13 @@
       "install_type": "pipx",
       "last_seen": "2026-05-20",
       "reason": "package-not-published:pipx:hatop"
+    },
+    "fevangelou/dbtop": {
+      "decision": "accepted",
+      "first_seen": "2026-12-15",
+      "install_type": "go",
+      "last_seen": "2026-12-15",
+      "reason": "ok"
     },
     "feychou/termotetris": {
       "decision": "rejected",
@@ -18682,6 +19004,13 @@
       "install_type": "",
       "last_seen": "2026-11-24",
       "reason": "no-runnable-cli-tui-signal"
+    },
+    "flyingnobita/llml": {
+      "decision": "accepted",
+      "first_seen": "2026-12-15",
+      "install_type": "go",
+      "last_seen": "2026-12-15",
+      "reason": "ok"
     },
     "flyingpie/windows-terminal-quake": {
       "decision": "rejected",
@@ -19943,6 +20272,13 @@
       "last_seen": "2026-10-26",
       "reason": "package-not-published:npm:gentle-shell"
     },
+    "gentleman-programming/gentle-shell-gpui": {
+      "decision": "rejected",
+      "first_seen": "2026-12-15",
+      "install_type": "",
+      "last_seen": "2026-12-15",
+      "reason": "no-runnable-cli-tui-signal"
+    },
     "gentoo-haskell/hackport": {
       "decision": "rejected",
       "first_seen": "2026-12-08",
@@ -20572,6 +20908,13 @@
       "install_type": "unknown",
       "last_seen": "2026-08-31",
       "reason": "no-install-mapping"
+    },
+    "glacierx/rproxy": {
+      "decision": "accepted",
+      "first_seen": "2026-12-15",
+      "install_type": "cargo",
+      "last_seen": "2026-12-15",
+      "reason": "ok"
     },
     "glade-tool/glade-mcp": {
       "decision": "rejected",
@@ -21861,6 +22204,13 @@
       "last_seen": "2026-08-10",
       "reason": "no-runnable-cli-tui-signal"
     },
+    "gurobi/docker-optimizer": {
+      "decision": "accepted",
+      "first_seen": "2026-12-15",
+      "install_type": "pipx",
+      "last_seen": "2026-12-15",
+      "reason": "ok"
+    },
     "gurveeer/cpp-obfuscator": {
       "decision": "rejected",
       "first_seen": "2026-05-20",
@@ -22756,6 +23106,13 @@
       "install_type": "pipx",
       "last_seen": "2026-08-03",
       "reason": "package-not-published:pipx:pacmangr"
+    },
+    "hejingzhouai/geminidock": {
+      "decision": "rejected",
+      "first_seen": "2026-12-15",
+      "install_type": "pipx",
+      "last_seen": "2026-12-15",
+      "reason": "package-not-published:pipx:geminidock"
     },
     "hejsil/zig-clap": {
       "decision": "rejected",
@@ -24192,6 +24549,13 @@
       "last_seen": "2026-08-03",
       "reason": "category-deny:mcp server"
     },
+    "ibm/cloud-pak-operations-cli": {
+      "decision": "accepted",
+      "first_seen": "2026-12-15",
+      "install_type": "pipx",
+      "last_seen": "2026-12-15",
+      "reason": "ok"
+    },
     "ibm/ibm-watsonx-orchestrate-adk": {
       "decision": "rejected",
       "first_seen": "2026-08-10",
@@ -24374,6 +24738,13 @@
       "last_seen": "2026-08-03",
       "reason": "no-install-mapping"
     },
+    "ignaciotcrespo/compose-preview-cli": {
+      "decision": "accepted",
+      "first_seen": "2026-12-15",
+      "install_type": "go",
+      "last_seen": "2026-12-15",
+      "reason": "ok"
+    },
     "ignicat/ghostsurf": {
       "decision": "rejected",
       "first_seen": "2026-11-16",
@@ -24394,6 +24765,13 @@
       "install_type": "",
       "last_seen": "2026-05-20",
       "reason": "no-runnable-cli-tui-signal"
+    },
+    "igormundstein/winmemorycleaner": {
+      "decision": "rejected",
+      "first_seen": "2026-12-15",
+      "install_type": "unknown",
+      "last_seen": "2026-12-15",
+      "reason": "no-install-mapping"
     },
     "igoropaniuk/stonks-cli": {
       "decision": "accepted",
@@ -24638,6 +25016,13 @@
       "first_seen": "2026-09-21",
       "install_type": "npm",
       "last_seen": "2026-09-21",
+      "reason": "ok"
+    },
+    "imetzach/daifuku": {
+      "decision": "accepted",
+      "first_seen": "2026-12-15",
+      "install_type": "go",
+      "last_seen": "2026-12-15",
       "reason": "ok"
     },
     "imjyotiraditya/dmt": {
@@ -25137,6 +25522,13 @@
       "last_seen": "2026-12-01",
       "reason": "ok"
     },
+    "ip2location/ip2convert": {
+      "decision": "accepted",
+      "first_seen": "2026-12-15",
+      "install_type": "go",
+      "last_seen": "2026-12-15",
+      "reason": "ok"
+    },
     "ip2location/ip2location-io-go": {
       "decision": "rejected",
       "first_seen": "2026-11-09",
@@ -25473,6 +25865,13 @@
       "last_seen": "2026-09-14",
       "reason": "no-install-mapping"
     },
+    "itzzhazzy/badgeupgrader": {
+      "decision": "rejected",
+      "first_seen": "2026-12-15",
+      "install_type": "cargo",
+      "last_seen": "2026-12-15",
+      "reason": "package-not-published:cargo:BadgeUpgrader"
+    },
     "ivan-hc/am": {
       "decision": "rejected",
       "first_seen": "2026-05-04",
@@ -25641,6 +26040,13 @@
       "last_seen": "2026-06-22",
       "reason": "no-runnable-cli-tui-signal"
     },
+    "jaciezyt/bot-avatar": {
+      "decision": "rejected",
+      "first_seen": "2026-12-15",
+      "install_type": "",
+      "last_seen": "2026-12-15",
+      "reason": "no-runnable-cli-tui-signal"
+    },
     "jackchuka/gh-dep": {
       "decision": "accepted",
       "first_seen": "2026-06-15",
@@ -25668,6 +26074,13 @@
       "install_type": "pipx",
       "last_seen": "2026-11-24",
       "reason": "ok"
+    },
+    "jackson-cmd/zeus-options-terminal": {
+      "decision": "rejected",
+      "first_seen": "2026-12-15",
+      "install_type": "",
+      "last_seen": "2026-12-15",
+      "reason": "no-runnable-cli-tui-signal"
     },
     "jackulau/coding.sh": {
       "decision": "rejected",
@@ -25856,6 +26269,13 @@
       "first_seen": "2026-05-20",
       "install_type": "",
       "last_seen": "2026-05-20",
+      "reason": "no-runnable-cli-tui-signal"
+    },
+    "jaksenc/icon-design": {
+      "decision": "rejected",
+      "first_seen": "2026-12-15",
+      "install_type": "",
+      "last_seen": "2026-12-15",
       "reason": "no-runnable-cli-tui-signal"
     },
     "jakubfi/emui": {
@@ -27888,6 +28308,13 @@
       "last_seen": "2026-05-20",
       "reason": "no-install-mapping"
     },
+    "jorgebucaran/autopair.fish": {
+      "decision": "rejected",
+      "first_seen": "2026-12-15",
+      "install_type": "unknown",
+      "last_seen": "2026-12-15",
+      "reason": "no-install-mapping"
+    },
     "jorgebucaran/colorette": {
       "decision": "rejected",
       "first_seen": "2026-05-18",
@@ -28770,6 +29197,13 @@
       "last_seen": "2026-05-04",
       "reason": "no-install-mapping"
     },
+    "kaaleksandr/dotnetversionsgo": {
+      "decision": "rejected",
+      "first_seen": "2026-12-15",
+      "install_type": "",
+      "last_seen": "2026-12-15",
+      "reason": "go-module-unverified"
+    },
     "kaankiziltug/logo-design-skill": {
       "decision": "rejected",
       "first_seen": "2026-10-05",
@@ -29617,6 +30051,13 @@
       "last_seen": "2026-05-25",
       "reason": "no-runnable-cli-tui-signal"
     },
+    "kiazh/machina-harness": {
+      "decision": "rejected",
+      "first_seen": "2026-12-15",
+      "install_type": "pipx",
+      "last_seen": "2026-12-15",
+      "reason": "package-not-published:pipx:Machina-Harness"
+    },
     "kiblee/tod0": {
       "decision": "rejected",
       "first_seen": "2026-05-20",
@@ -30030,6 +30471,13 @@
       "last_seen": "2026-11-09",
       "reason": "category-deny:mcp server"
     },
+    "kmanisk/rogtui": {
+      "decision": "accepted",
+      "first_seen": "2026-12-15",
+      "install_type": "cargo",
+      "last_seen": "2026-12-15",
+      "reason": "ok"
+    },
     "kmarius/lfm": {
       "decision": "rejected",
       "first_seen": "2026-05-20",
@@ -30225,6 +30673,13 @@
       "install_type": "go",
       "last_seen": "2026-05-20",
       "reason": "cleanup-not-visual-terminal-app"
+    },
+    "komako-workshop/digital-oracle": {
+      "decision": "rejected",
+      "first_seen": "2026-12-15",
+      "install_type": "",
+      "last_seen": "2026-12-15",
+      "reason": "category-deny:agent skill"
     },
     "koneko/nodeattack": {
       "decision": "rejected",
@@ -30883,6 +31338,13 @@
       "install_type": "pipx",
       "last_seen": "2026-08-03",
       "reason": "package-not-published:pipx:saml2aws-multi"
+    },
+    "kyleabaker/wp-useragent": {
+      "decision": "rejected",
+      "first_seen": "2026-12-15",
+      "install_type": "",
+      "last_seen": "2026-12-15",
+      "reason": "library-lead:^\\s*(a|an|the)\\s+[^.]{0,60}\\b("
     },
     "kylebrowning/bleswiftcli": {
       "decision": "rejected",
@@ -32851,6 +33313,13 @@
       "last_seen": "2026-05-20",
       "reason": "no-runnable-cli-tui-signal"
     },
+    "lpalbou/abstracttui": {
+      "decision": "accepted",
+      "first_seen": "2026-12-15",
+      "install_type": "cargo",
+      "last_seen": "2026-12-15",
+      "reason": "ok"
+    },
     "lpanebr/yazi-plugins": {
       "decision": "rejected",
       "first_seen": "2026-05-20",
@@ -33110,6 +33579,13 @@
       "last_seen": "2026-07-06",
       "reason": "no-install-mapping"
     },
+    "lunargon/bolt-tui": {
+      "decision": "accepted",
+      "first_seen": "2026-12-15",
+      "install_type": "go",
+      "last_seen": "2026-12-15",
+      "reason": "ok"
+    },
     "lunchflow/actual-flow": {
       "decision": "rejected",
       "first_seen": "2026-06-15",
@@ -33327,6 +33803,13 @@
       "last_seen": "2026-11-09",
       "reason": "no-runnable-cli-tui-signal"
     },
+    "lyrenius/thu-learn-cli": {
+      "decision": "rejected",
+      "first_seen": "2026-12-15",
+      "install_type": "cargo",
+      "last_seen": "2026-12-15",
+      "reason": "package-not-published:cargo:thu-learn-cli"
+    },
     "lysyi3m/macos-terminal-themes": {
       "decision": "rejected",
       "first_seen": "2026-08-24",
@@ -33522,6 +34005,13 @@
       "install_type": "go",
       "last_seen": "2026-06-08",
       "reason": "ok"
+    },
+    "madarco/agentbox": {
+      "decision": "rejected",
+      "first_seen": "2026-12-15",
+      "install_type": "",
+      "last_seen": "2026-12-15",
+      "reason": "no-runnable-cli-tui-signal"
     },
     "madcalf/tealeaf_c1_tictactoe_oo": {
       "decision": "rejected",
@@ -33781,6 +34271,13 @@
       "install_type": "cargo",
       "last_seen": "2026-11-16",
       "reason": "ok"
+    },
+    "makandra/geordi": {
+      "decision": "rejected",
+      "first_seen": "2026-12-15",
+      "install_type": "unknown",
+      "last_seen": "2026-12-15",
+      "reason": "no-install-mapping"
     },
     "makarovcode/rubywarriorgui": {
       "decision": "rejected",
@@ -34475,6 +34972,13 @@
       "last_seen": "2026-09-28",
       "reason": "ok"
     },
+    "masscodeio/masscode": {
+      "decision": "rejected",
+      "first_seen": "2026-12-15",
+      "install_type": "",
+      "last_seen": "2026-12-15",
+      "reason": "category-deny:mcp server"
+    },
     "massgen/massgen": {
       "decision": "rejected",
       "first_seen": "2026-05-18",
@@ -34761,6 +35265,13 @@
       "install_type": "",
       "last_seen": "2026-11-16",
       "reason": "library-lead:\\bbindings?\\s+for\\b"
+    },
+    "mattrobenolt/appify": {
+      "decision": "rejected",
+      "first_seen": "2026-12-15",
+      "install_type": "unknown",
+      "last_seen": "2026-12-15",
+      "reason": "no-install-mapping"
     },
     "matze/strides": {
       "decision": "accepted",
@@ -35945,6 +36456,13 @@
       "last_seen": "2026-05-18",
       "reason": "cleanup-not-visual-terminal-app"
     },
+    "mifsopo1/mifblender": {
+      "decision": "rejected",
+      "first_seen": "2026-12-15",
+      "install_type": "",
+      "last_seen": "2026-12-15",
+      "reason": "category-deny:mcp server"
+    },
     "miftahul-islam-efaz/motion-graphics-skill": {
       "decision": "rejected",
       "first_seen": "2026-10-19",
@@ -36035,6 +36553,13 @@
       "install_type": "cargo",
       "last_seen": "2026-05-18",
       "reason": "cleanup-not-visual-terminal-app"
+    },
+    "mikecann/threadbear": {
+      "decision": "rejected",
+      "first_seen": "2026-12-15",
+      "install_type": "",
+      "last_seen": "2026-12-15",
+      "reason": "no-runnable-cli-tui-signal"
     },
     "mikecel79/dismgui": {
       "decision": "rejected",
@@ -37547,6 +38072,13 @@
       "install_type": "pipx",
       "last_seen": "2026-05-20",
       "reason": "package-not-published:pipx:urwim"
+    },
+    "mrpaidsocial/arcads-claude-code-mrpaidsocial": {
+      "decision": "rejected",
+      "first_seen": "2026-12-15",
+      "install_type": "",
+      "last_seen": "2026-12-15",
+      "reason": "category-deny:agent skill"
     },
     "mrpc2003/snakegame_team10": {
       "decision": "rejected",
@@ -39683,6 +40215,13 @@
       "last_seen": "2026-05-20",
       "reason": "package-not-published:pipx:overflow-tv"
     },
+    "nixwerk/pydrime": {
+      "decision": "accepted",
+      "first_seen": "2026-12-15",
+      "install_type": "pipx",
+      "last_seen": "2026-12-15",
+      "reason": "ok"
+    },
     "njbrake/agent-of-empires": {
       "decision": "rejected",
       "first_seen": "2026-05-04",
@@ -40355,6 +40894,13 @@
       "last_seen": "2026-09-21",
       "reason": "ok"
     },
+    "nullscry/finish-it": {
+      "decision": "accepted",
+      "first_seen": "2026-12-15",
+      "install_type": "cargo",
+      "last_seen": "2026-12-15",
+      "reason": "ok"
+    },
     "nullstalgia/yap": {
       "decision": "rejected",
       "first_seen": "2026-06-22",
@@ -40733,6 +41279,13 @@
       "last_seen": "2026-05-18",
       "reason": "no-install-mapping"
     },
+    "octoberswimmer/masc": {
+      "decision": "accepted",
+      "first_seen": "2026-12-15",
+      "install_type": "go",
+      "last_seen": "2026-12-15",
+      "reason": "ok"
+    },
     "oddlama/gentoo-install": {
       "decision": "rejected",
       "first_seen": "2026-08-10",
@@ -40753,6 +41306,13 @@
       "install_type": "",
       "last_seen": "2026-07-27",
       "reason": "no-runnable-cli-tui-signal"
+    },
+    "oevortex/ctx-coding-agent": {
+      "decision": "rejected",
+      "first_seen": "2026-12-15",
+      "install_type": "pipx",
+      "last_seen": "2026-12-15",
+      "reason": "package-not-published:pipx:ctx-coding-agent"
     },
     "oevortex/vtx-coding-agent": {
       "decision": "accepted",
@@ -41356,6 +41916,13 @@
       "last_seen": "2026-08-03",
       "reason": "ok"
     },
+    "openai/openai-cli": {
+      "decision": "accepted",
+      "first_seen": "2026-12-15",
+      "install_type": "go",
+      "last_seen": "2026-12-15",
+      "reason": "ok"
+    },
     "openapi-generators/openapi-python-client": {
       "decision": "rejected",
       "first_seen": "2026-08-03",
@@ -41950,6 +42517,13 @@
       "install_type": "",
       "last_seen": "2026-08-10",
       "reason": "no-runnable-cli-tui-signal"
+    },
+    "orionnmm/pulse": {
+      "decision": "accepted",
+      "first_seen": "2026-12-15",
+      "install_type": "go",
+      "last_seen": "2026-12-15",
+      "reason": "ok"
     },
     "orkas-ai/orkas": {
       "decision": "rejected",
@@ -44093,12 +44667,26 @@
       "last_seen": "2026-05-18",
       "reason": "cleanup-not-visual-terminal-app"
     },
+    "poerror/ncurses-css": {
+      "decision": "rejected",
+      "first_seen": "2026-12-15",
+      "install_type": "unknown",
+      "last_seen": "2026-12-15",
+      "reason": "no-install-mapping"
+    },
     "poetaman/arttime": {
       "decision": "rejected",
       "first_seen": "2026-05-18",
       "install_type": "unknown",
       "last_seen": "2026-05-18",
       "reason": "no-install-mapping"
+    },
+    "polblancoo/tubetui": {
+      "decision": "accepted",
+      "first_seen": "2026-12-15",
+      "install_type": "cargo",
+      "last_seen": "2026-12-15",
+      "reason": "ok"
     },
     "polinavd/multimodal-tcell-classifier": {
       "decision": "rejected",
@@ -44625,6 +45213,13 @@
       "last_seen": "2026-06-08",
       "reason": "no-runnable-cli-tui-signal"
     },
+    "programmersd21/ratatui-shader": {
+      "decision": "rejected",
+      "first_seen": "2026-12-15",
+      "install_type": "",
+      "last_seen": "2026-12-15",
+      "reason": "category-deny:widget for ratatui"
+    },
     "programmersd21/ratatui-skill": {
       "decision": "rejected",
       "first_seen": "2026-12-01",
@@ -44946,6 +45541,13 @@
       "install_type": "",
       "last_seen": "2026-05-04",
       "reason": "library-lead:^\\s*\\S+\\s+is\\s+(a|an|the)\\s+[^"
+    },
+    "ptmcg/logmerger": {
+      "decision": "accepted",
+      "first_seen": "2026-12-15",
+      "install_type": "pipx",
+      "last_seen": "2026-12-15",
+      "reason": "ok"
     },
     "ptpt52/sendip": {
       "decision": "rejected",
@@ -45995,6 +46597,13 @@
       "first_seen": "2026-06-01",
       "install_type": "go",
       "last_seen": "2026-06-01",
+      "reason": "ok"
+    },
+    "rapidloop/pgdash": {
+      "decision": "accepted",
+      "first_seen": "2026-12-15",
+      "install_type": "go",
+      "last_seen": "2026-12-15",
       "reason": "ok"
     },
     "rapidloop/rtop": {
@@ -47894,6 +48503,13 @@
       "last_seen": "2026-08-03",
       "reason": "library-lead:^\\s*(a|an|the)\\s+[^.]{0,60}\\b("
     },
+    "rpratap2111/portfind": {
+      "decision": "accepted",
+      "first_seen": "2026-12-15",
+      "install_type": "go",
+      "last_seen": "2026-12-15",
+      "reason": "ok"
+    },
     "rr-/urwid_readline": {
       "decision": "accepted",
       "first_seen": "2026-12-08",
@@ -48326,6 +48942,13 @@
       "first_seen": "2026-05-18",
       "install_type": "unknown",
       "last_seen": "2026-05-18",
+      "reason": "no-install-mapping"
+    },
+    "ryanpmcg/weppcliff": {
+      "decision": "rejected",
+      "first_seen": "2026-12-15",
+      "install_type": "unknown",
+      "last_seen": "2026-12-15",
       "reason": "no-install-mapping"
     },
     "ryanscottlewis/mruby-termbox": {
@@ -49679,6 +50302,13 @@
       "last_seen": "2026-05-20",
       "reason": "package-not-published:pipx:Sentinel-D1"
     },
+    "sedwards2009/extraterm": {
+      "decision": "rejected",
+      "first_seen": "2026-12-15",
+      "install_type": "",
+      "last_seen": "2026-12-15",
+      "reason": "no-runnable-cli-tui-signal"
+    },
     "seebye/urwid-ueberzogen": {
       "decision": "rejected",
       "first_seen": "2026-05-20",
@@ -49706,6 +50336,13 @@
       "install_type": "pipx",
       "last_seen": "2026-05-18",
       "reason": "cleanup-not-visual-terminal-app"
+    },
+    "segmentio/chamber": {
+      "decision": "accepted",
+      "first_seen": "2026-12-15",
+      "install_type": "go",
+      "last_seen": "2026-12-15",
+      "reason": "ok"
     },
     "seko99/agentweaver": {
       "decision": "rejected",
@@ -50757,6 +51394,13 @@
       "last_seen": "2026-07-27",
       "reason": "no-install-mapping"
     },
+    "simon-he95/pi": {
+      "decision": "accepted",
+      "first_seen": "2026-12-15",
+      "install_type": "cargo",
+      "last_seen": "2026-12-15",
+      "reason": "ok"
+    },
     "simon-he95/vue-tui": {
       "decision": "rejected",
       "first_seen": "2026-05-25",
@@ -51154,6 +51798,13 @@
       "first_seen": "2026-06-15",
       "install_type": "",
       "last_seen": "2026-06-15",
+      "reason": "no-runnable-cli-tui-signal"
+    },
+    "skarab42/kerm": {
+      "decision": "rejected",
+      "first_seen": "2026-12-15",
+      "install_type": "",
+      "last_seen": "2026-12-15",
       "reason": "no-runnable-cli-tui-signal"
     },
     "skardyy/mcat": {
@@ -51681,6 +52332,13 @@
       "last_seen": "2026-05-25",
       "reason": "no-tui-signal"
     },
+    "software-mansion/argent": {
+      "decision": "accepted",
+      "first_seen": "2026-12-15",
+      "install_type": "npm",
+      "last_seen": "2026-12-15",
+      "reason": "ok"
+    },
     "software-mansion/radon-ide": {
       "decision": "rejected",
       "first_seen": "2026-05-20",
@@ -52031,6 +52689,13 @@
       "last_seen": "2026-05-20",
       "reason": "no-tui-signal"
     },
+    "sparklost/donacord": {
+      "decision": "rejected",
+      "first_seen": "2026-12-15",
+      "install_type": "pipx",
+      "last_seen": "2026-12-15",
+      "reason": "package-not-published:pipx:donacord"
+    },
     "sparklost/endcord": {
       "decision": "rejected",
       "first_seen": "2026-05-25",
@@ -52289,6 +52954,13 @@
       "install_type": "",
       "last_seen": "2026-05-20",
       "reason": "library-lead:^\\s*(a|an|the)\\s+[^.]{0,60}\\b("
+    },
+    "srivarsank/glide": {
+      "decision": "rejected",
+      "first_seen": "2026-12-15",
+      "install_type": "",
+      "last_seen": "2026-12-15",
+      "reason": "category-deny:mcp server"
     },
     "srothgan/claude-code-rust": {
       "decision": "rejected",
@@ -52870,6 +53542,13 @@
       "install_type": "",
       "last_seen": "2026-08-03",
       "reason": "no-runnable-cli-tui-signal"
+    },
+    "studiorack/studiorack-cli": {
+      "decision": "rejected",
+      "first_seen": "2026-12-15",
+      "install_type": "npm",
+      "last_seen": "2026-12-15",
+      "reason": "package-not-published:npm:studiorack-cli"
     },
     "study8677/antigravity-workspace-template": {
       "decision": "rejected",
@@ -53620,6 +54299,13 @@
       "last_seen": "2026-05-20",
       "reason": "cleanup-not-visual-terminal-app"
     },
+    "syphodev-yt/roblox-ai-skills": {
+      "decision": "rejected",
+      "first_seen": "2026-12-15",
+      "install_type": "",
+      "last_seen": "2026-12-15",
+      "reason": "category-deny:agent skill"
+    },
     "sys-harmony/minisnake": {
       "decision": "rejected",
       "first_seen": "2026-05-20",
@@ -54257,6 +54943,13 @@
       "last_seen": "2026-11-09",
       "reason": "no-install-mapping"
     },
+    "tednaleid/montty": {
+      "decision": "rejected",
+      "first_seen": "2026-12-15",
+      "install_type": "unknown",
+      "last_seen": "2026-12-15",
+      "reason": "no-install-mapping"
+    },
     "teee32/biliterminal": {
       "decision": "rejected",
       "first_seen": "2026-05-20",
@@ -54739,6 +55432,13 @@
       "install_type": "unknown",
       "last_seen": "2026-05-04",
       "reason": "no-install-mapping"
+    },
+    "thatrebeccarae/claude-marketing": {
+      "decision": "rejected",
+      "first_seen": "2026-12-15",
+      "install_type": "",
+      "last_seen": "2026-12-15",
+      "reason": "category-deny:agent skill"
     },
     "thatstoasty/stump": {
       "decision": "rejected",
@@ -56056,6 +56756,13 @@
       "last_seen": "2026-08-03",
       "reason": "no-runnable-cli-tui-signal"
     },
+    "tonicai/textual": {
+      "decision": "accepted",
+      "first_seen": "2026-12-15",
+      "install_type": "pipx",
+      "last_seen": "2026-12-15",
+      "reason": "ok"
+    },
     "tonnode/mcp": {
       "decision": "rejected",
       "first_seen": "2026-07-20",
@@ -56195,6 +56902,13 @@
       "install_type": "",
       "last_seen": "2026-05-20",
       "reason": "no-runnable-cli-tui-signal"
+    },
+    "toumanlin/rimarcho": {
+      "decision": "rejected",
+      "first_seen": "2026-12-15",
+      "install_type": "",
+      "last_seen": "2026-12-15",
+      "reason": "category-deny:mcp server"
     },
     "tox-dev/pipdeptree": {
       "decision": "rejected",
@@ -56630,6 +57344,13 @@
       "last_seen": "2026-06-01",
       "reason": "no-runnable-cli-tui-signal"
     },
+    "tsugliani/zcli-vsphere": {
+      "decision": "rejected",
+      "first_seen": "2026-12-15",
+      "install_type": "unknown",
+      "last_seen": "2026-12-15",
+      "reason": "no-install-mapping"
+    },
     "tsukeruu/tarotui": {
       "decision": "rejected",
       "first_seen": "2026-05-25",
@@ -56698,6 +57419,13 @@
       "first_seen": "2026-06-29",
       "install_type": "unknown",
       "last_seen": "2026-06-29",
+      "reason": "no-install-mapping"
+    },
+    "tuareg0xffff/tomeshelf-pub-": {
+      "decision": "rejected",
+      "first_seen": "2026-12-15",
+      "install_type": "unknown",
+      "last_seen": "2026-12-15",
       "reason": "no-install-mapping"
     },
     "tubelabhq/youtube-research-skills": {
@@ -57141,6 +57869,13 @@
       "last_seen": "2026-09-28",
       "reason": "no-install-mapping"
     },
+    "udiboy1209/dotfiles": {
+      "decision": "rejected",
+      "first_seen": "2026-12-15",
+      "install_type": "",
+      "last_seen": "2026-12-15",
+      "reason": "name-pattern:(^|/)dotfiles?($|[-_])"
+    },
     "udondan/cfn-teleport": {
       "decision": "accepted",
       "first_seen": "2026-09-28",
@@ -57252,6 +57987,13 @@
       "install_type": "",
       "last_seen": "2026-06-29",
       "reason": "no-runnable-cli-tui-signal"
+    },
+    "umaj35ty/ltop": {
+      "decision": "accepted",
+      "first_seen": "2026-12-15",
+      "install_type": "cargo",
+      "last_seen": "2026-12-15",
+      "reason": "ok"
     },
     "umogal/terminalquest": {
       "decision": "rejected",
@@ -57687,6 +58429,13 @@
       "last_seen": "2026-12-01",
       "reason": "no-runnable-cli-tui-signal"
     },
+    "uzairdeveloper223/mtpoc": {
+      "decision": "rejected",
+      "first_seen": "2026-12-15",
+      "install_type": "pipx",
+      "last_seen": "2026-12-15",
+      "reason": "package-not-published:pipx:mtpoc"
+    },
     "v0id-v2/void-tools-v2.0": {
       "decision": "rejected",
       "first_seen": "2026-06-01",
@@ -57721,6 +58470,13 @@
       "install_type": "go",
       "last_seen": "2026-05-04",
       "reason": "max-new-cap"
+    },
+    "vaddy/go-vaddy": {
+      "decision": "rejected",
+      "first_seen": "2026-12-15",
+      "install_type": "",
+      "last_seen": "2026-12-15",
+      "reason": "go-module-unverified"
     },
     "vadimdemedes/ink": {
       "decision": "deferred",
@@ -57967,6 +58723,13 @@
       "last_seen": "2026-09-14",
       "reason": "no-runnable-cli-tui-signal"
     },
+    "veasel-labs/veasel": {
+      "decision": "rejected",
+      "first_seen": "2026-12-15",
+      "install_type": "unknown",
+      "last_seen": "2026-12-15",
+      "reason": "no-install-mapping"
+    },
     "vectora-foundry/native-devtools-mcp": {
       "decision": "rejected",
       "first_seen": "2026-09-28",
@@ -58028,6 +58791,13 @@
       "first_seen": "2026-05-20",
       "install_type": "unknown",
       "last_seen": "2026-05-20",
+      "reason": "no-install-mapping"
+    },
+    "velorek1/terminalperiodictable": {
+      "decision": "rejected",
+      "first_seen": "2026-12-15",
+      "install_type": "unknown",
+      "last_seen": "2026-12-15",
       "reason": "no-install-mapping"
     },
     "veltzer/java-jncurses": {
@@ -58765,6 +59535,13 @@
       "last_seen": "2026-05-20",
       "reason": "category-deny:agent skill"
     },
+    "voltagent/claude-code-skills": {
+      "decision": "rejected",
+      "first_seen": "2026-12-15",
+      "install_type": "",
+      "last_seen": "2026-12-15",
+      "reason": "category-deny:agent skill"
+    },
     "vonglasow/gaia": {
       "decision": "accepted",
       "first_seen": "2026-07-06",
@@ -58806,6 +59583,13 @@
       "install_type": "",
       "last_seen": "2026-08-03",
       "reason": "library-lead:^\\s*\\S+\\s+is\\s+(a|an|the)\\s+[^"
+    },
+    "voxnexusai/voxnexus-mt.cpp": {
+      "decision": "rejected",
+      "first_seen": "2026-12-15",
+      "install_type": "unknown",
+      "last_seen": "2026-12-15",
+      "reason": "no-install-mapping"
     },
     "voxpupuli/jgrep": {
       "decision": "rejected",
@@ -59010,6 +59794,13 @@
       "last_seen": "2026-05-20",
       "reason": "no-runnable-cli-tui-signal"
     },
+    "w-winter/dot314": {
+      "decision": "rejected",
+      "first_seen": "2026-12-15",
+      "install_type": "npm",
+      "last_seen": "2026-12-15",
+      "reason": "package-not-published:npm:dot314"
+    },
     "w1ckedxt/cynical-sally": {
       "decision": "rejected",
       "first_seen": "2026-06-08",
@@ -59142,6 +59933,13 @@
       "install_type": "unknown",
       "last_seen": "2026-08-03",
       "reason": "no-install-mapping"
+    },
+    "wakatara/harsh": {
+      "decision": "accepted",
+      "first_seen": "2026-12-15",
+      "install_type": "go",
+      "last_seen": "2026-12-15",
+      "reason": "ok"
     },
     "wakataw/pyproc": {
       "decision": "rejected",
@@ -59920,6 +60718,13 @@
       "last_seen": "2026-05-20",
       "reason": "ok"
     },
+    "wilson0523/rom-cli": {
+      "decision": "rejected",
+      "first_seen": "2026-12-15",
+      "install_type": "pipx",
+      "last_seen": "2026-12-15",
+      "reason": "package-not-published:pipx:rom-cli"
+    },
     "wilsonglasser/oryxis": {
       "decision": "rejected",
       "first_seen": "2026-08-03",
@@ -60157,6 +60962,13 @@
       "install_type": "pipx",
       "last_seen": "2026-10-26",
       "reason": "package-not-published:pipx:wayland-debug"
+    },
+    "wodiom/viaduct-cli": {
+      "decision": "rejected",
+      "first_seen": "2026-12-15",
+      "install_type": "npm",
+      "last_seen": "2026-12-15",
+      "reason": "package-not-published:npm:Viaduct-CLI"
     },
     "wodrichw/ants": {
       "decision": "rejected",
@@ -60648,6 +61460,13 @@
       "last_seen": "2026-06-15",
       "reason": "package-not-published:npm:claude-rescue"
     },
+    "xdev-language/xdev-wtui": {
+      "decision": "rejected",
+      "first_seen": "2026-12-15",
+      "install_type": "",
+      "last_seen": "2026-12-15",
+      "reason": "no-runnable-cli-tui-signal"
+    },
     "xdiego1st/gtoolkit": {
       "decision": "accepted",
       "first_seen": "2026-12-08",
@@ -60781,6 +61600,13 @@
       "last_seen": "2026-08-24",
       "reason": "no-install-mapping"
     },
+    "xibbon/xo": {
+      "decision": "rejected",
+      "first_seen": "2026-12-15",
+      "install_type": "",
+      "last_seen": "2026-12-15",
+      "reason": "category-deny:agent skill"
+    },
     "xichan96/dinotty": {
       "decision": "rejected",
       "first_seen": "2026-08-03",
@@ -60857,6 +61683,13 @@
       "install_type": "",
       "last_seen": "2026-05-20",
       "reason": "no-runnable-cli-tui-signal"
+    },
+    "xixu-me/apds": {
+      "decision": "rejected",
+      "first_seen": "2026-12-15",
+      "install_type": "npm",
+      "last_seen": "2026-12-15",
+      "reason": "package-not-published:npm:apds"
     },
     "xjoker/codex-switch": {
       "decision": "accepted",
@@ -60975,6 +61808,13 @@
       "first_seen": "2026-11-09",
       "install_type": "go",
       "last_seen": "2026-11-09",
+      "reason": "ok"
+    },
+    "xsser/agx": {
+      "decision": "accepted",
+      "first_seen": "2026-12-15",
+      "install_type": "pipx",
+      "last_seen": "2026-12-15",
       "reason": "ok"
     },
     "xterminal86/nrogue": {
@@ -61663,6 +62503,13 @@
       "last_seen": "2026-05-20",
       "reason": "ok"
     },
+    "ynb-apt/kaskade": {
+      "decision": "accepted",
+      "first_seen": "2026-12-15",
+      "install_type": "cargo",
+      "last_seen": "2026-12-15",
+      "reason": "ok"
+    },
     "ynqa/promkit": {
       "decision": "rejected",
       "first_seen": "2026-07-27",
@@ -61893,6 +62740,13 @@
       "install_type": "unknown",
       "last_seen": "2026-08-31",
       "reason": "no-install-mapping"
+    },
+    "ys-l/csvlens": {
+      "decision": "accepted",
+      "first_seen": "2026-12-15",
+      "install_type": "cargo",
+      "last_seen": "2026-12-15",
+      "reason": "ok"
     },
     "ys-ll/uniterm": {
       "decision": "rejected",
@@ -63008,6 +63862,6 @@
       "reason": "package-not-published:pipx:AIO-Webtoon-Downloader"
     }
   },
-  "updated_at": "2026-12-08T03:21:06+00:00",
+  "updated_at": "2026-12-15T11:09:16+00:00",
   "version": 1
 }

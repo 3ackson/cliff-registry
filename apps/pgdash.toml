@@ -1,0 +1,12 @@
+name = "pgdash"
+description = "Command-line tool for interacting with pgdash.io"
+author = "rapidloop"
+homepage = "https://github.com/rapidloop/pgdash"
+readme = "https://raw.githubusercontent.com/rapidloop/pgdash/master/README.md"
+tags = ["cli"]
+category = "Shell utilities"
+license = "APACHE-2.0"
+
+[[installs]]
+type = "go"
+package = "github.com/rapidloop/pgdash@latest"

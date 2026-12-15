@@ -1,0 +1,12 @@
+name = "textual-canvas"
+description = "A simple character-based canvas widget for use with Textual."
+author = "davep"
+homepage = "https://github.com/davep/textual-canvas"
+readme = "https://raw.githubusercontent.com/davep/textual-canvas/main/README.md"
+tags = ["cli"]
+category = "Other"
+license = "MIT"
+
+[[installs]]
+type = "pipx"
+package = "textual-canvas"

@@ -1,0 +1,12 @@
+name = "agx"
+description = "2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tail..."
+author = "xsser"
+homepage = "https://github.com/xsser/agx"
+readme = "https://raw.githubusercontent.com/xsser/agx/main/README.md"
+tags = ["cli"]
+category = "AI tools"
+license = "MIT"
+
+[[installs]]
+type = "pipx"
+package = "agx"

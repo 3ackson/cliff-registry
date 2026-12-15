@@ -1,0 +1,12 @@
+name = "bolt-tui"
+description = "A Terminal User Interface (TUI) for viewing and managing BoltDB files.A fast, lazygit-style Terminal UI (TUI) for ins..."
+author = "lunargon"
+homepage = "https://github.com/lunargon/bolt-tui"
+readme = "https://raw.githubusercontent.com/lunargon/bolt-tui/main/README.md"
+tags = ["tui"]
+category = "File management"
+license = "MIT"
+
+[[installs]]
+type = "go"
+package = "github.com/lunargon/bolt-tui@latest"

@@ -1,0 +1,11 @@
+name = "aws-tui-bporter816"
+description = "Terminal UI for AWS"
+author = "bporter816"
+homepage = "https://github.com/bporter816/aws-tui"
+readme = "https://raw.githubusercontent.com/bporter816/aws-tui/main/README.md"
+tags = ["cli"]
+category = "DevOps"
+
+[[installs]]
+type = "go"
+package = "github.com/bporter816/aws-tui@latest"

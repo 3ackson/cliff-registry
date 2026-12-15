@@ -1,0 +1,12 @@
+name = "romtools"
+description = "A menu-based (CLI & TUI) Linux tool for Android ROM unpacking, repacking, conversion, and partition utilities"
+author = "Danda420"
+homepage = "https://github.com/Danda420/RomTools"
+readme = "https://raw.githubusercontent.com/Danda420/RomTools/main/README.md"
+tags = ["cli"]
+category = "File management"
+license = "GPL-3.0"
+
+[[installs]]
+type = "pipx"
+package = "RomTools"

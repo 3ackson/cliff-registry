@@ -1,0 +1,12 @@
+name = "pi"
+description = "smart terminal tool"
+author = "Simon-He95"
+homepage = "https://github.com/Simon-He95/pi"
+readme = "https://raw.githubusercontent.com/Simon-He95/pi/main/README.md"
+tags = ["cli"]
+category = "Shell utilities"
+license = "MIT"
+
+[[installs]]
+type = "cargo"
+package = "pi"

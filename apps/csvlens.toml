@@ -1,0 +1,12 @@
+name = "csvlens"
+description = "Command line csv viewer"
+author = "YS-L"
+homepage = "https://github.com/YS-L/csvlens"
+readme = "https://raw.githubusercontent.com/YS-L/csvlens/main/README.md"
+tags = ["cli"]
+category = "Data tools"
+license = "MIT"
+
+[[installs]]
+type = "cargo"
+package = "csvlens"

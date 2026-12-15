@@ -1,0 +1,12 @@
+name = "lazyteams"
+description = "TUI client for Microsoft Teams. Runs entirely in the terminal — no Electron, no browser. Built with Go + Bubble Tea."
+author = "agmonetti"
+homepage = "https://github.com/agmonetti/lazyteams"
+readme = "https://raw.githubusercontent.com/agmonetti/lazyteams/main/README.md"
+tags = ["tui"]
+category = "Productivity"
+license = "GPL-3.0"
+
+[[installs]]
+type = "go"
+package = "github.com/agmonetti/lazyteams@latest"

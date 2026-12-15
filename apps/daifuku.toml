@@ -1,0 +1,12 @@
+name = "daifuku"
+description = "A pure Go, cgo-free terminal UI inspired by notcurses: planes, terminfo, Unicode width, opt-in mouse, widgets, graphics."
+author = "IMetZach"
+homepage = "https://github.com/IMetZach/daifuku"
+readme = "https://raw.githubusercontent.com/IMetZach/daifuku/main/README.md"
+tags = ["cli"]
+category = "AI tools"
+license = "MIT"
+
+[[installs]]
+type = "go"
+package = "github.com/IMetZach/daifuku@latest"

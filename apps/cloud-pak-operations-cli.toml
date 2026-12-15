@@ -1,0 +1,12 @@
+name = "cloud-pak-operations-cli"
+description = "The IBM Cloud Pak Operations CLI extends the capabilities of the OpenShift (oc) and Cloud Pak for Data (cpd-cli) comm..."
+author = "IBM"
+homepage = "https://github.com/IBM/cloud-pak-operations-cli"
+readme = "https://raw.githubusercontent.com/IBM/cloud-pak-operations-cli/master/README.md"
+tags = ["cli"]
+category = "DevOps"
+license = "APACHE-2.0"
+
+[[installs]]
+type = "pipx"
+package = "cloud-pak-operations-cli"

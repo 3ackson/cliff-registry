@@ -1,0 +1,12 @@
+name = "puzzletea"
+description = "A collection of puzzle bubbles for BubbleTea."
+author = "FelineStateMachine"
+homepage = "https://github.com/FelineStateMachine/puzzletea"
+readme = "https://raw.githubusercontent.com/FelineStateMachine/puzzletea/main/README.md"
+tags = ["cli"]
+category = "Games"
+license = "MIT"
+
+[[installs]]
+type = "go"
+package = "github.com/FelineStateMachine/puzzletea@latest"

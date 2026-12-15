@@ -1,0 +1,12 @@
+name = "rproxy"
+description = "A blazing fast, cross-platform TCP & UDP proxy with automatic DNS re-resolution and a built-in terminal UI config edi..."
+author = "glacierx"
+homepage = "https://github.com/glacierx/rproxy"
+readme = "https://raw.githubusercontent.com/glacierx/rproxy/master/README.md"
+tags = ["cli"]
+category = "Shell utilities"
+license = "MIT"
+
+[[installs]]
+type = "cargo"
+package = "rproxy"

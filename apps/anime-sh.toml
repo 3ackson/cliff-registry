@@ -1,0 +1,12 @@
+name = "anime-sh"
+description = "A terminal app for tracking anime, with AniList sync. A student project built with AI coding help. Python, MIT."
+author = "Anime123450"
+homepage = "https://github.com/Anime123450/anime-sh"
+readme = "https://raw.githubusercontent.com/Anime123450/anime-sh/master/README.md"
+tags = ["cli"]
+category = "Music & media"
+license = "MIT"
+
+[[installs]]
+type = "pipx"
+package = "anime-sh"

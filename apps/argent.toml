@@ -1,0 +1,12 @@
+name = "argent"
+description = "AI agent toolkit for developing and testing iOS, Android, web, macOS, and TV apps. Drive UI, run E2E tests, and profi..."
+author = "software-mansion"
+homepage = "https://github.com/software-mansion/argent"
+readme = "https://raw.githubusercontent.com/software-mansion/argent/main/README.md"
+tags = ["cli"]
+category = "AI tools"
+license = "APACHE-2.0"
+
+[[installs]]
+type = "npm"
+package = "argent"

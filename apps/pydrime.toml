@@ -1,0 +1,12 @@
+name = "pydrime"
+description = "PyDrime is a Python command-line tool and API client for uploading, downloading, and managing files on Drime Cloud."
+author = "nixwerk"
+homepage = "https://github.com/nixwerk/pydrime"
+readme = "https://raw.githubusercontent.com/nixwerk/pydrime/main/README.md"
+tags = ["cli"]
+category = "File management"
+license = "MIT"
+
+[[installs]]
+type = "pipx"
+package = "pydrime"

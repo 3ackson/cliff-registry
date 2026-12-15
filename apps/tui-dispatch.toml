@@ -1,0 +1,12 @@
+name = "tui-dispatch"
+description = "Centralized state management for Rust TUI apps (ratatui + crossterm)"
+author = "dmk"
+homepage = "https://github.com/dmk/tui-dispatch"
+readme = "https://raw.githubusercontent.com/dmk/tui-dispatch/main/README.md"
+tags = ["cli"]
+category = "Other"
+license = "MIT"
+
+[[installs]]
+type = "cargo"
+package = "tui-dispatch"

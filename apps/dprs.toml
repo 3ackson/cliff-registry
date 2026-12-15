@@ -1,0 +1,12 @@
+name = "dprs"
+description = "Terminal UI for managing Docker containers and following their logs during development."
+author = "durableprogramming"
+homepage = "https://github.com/durableprogramming/dprs"
+readme = "https://raw.githubusercontent.com/durableprogramming/dprs/master/README.md"
+tags = ["cli"]
+category = "DevOps"
+license = "MIT"
+
+[[installs]]
+type = "cargo"
+package = "dprs"

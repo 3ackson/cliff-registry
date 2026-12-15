@@ -1,0 +1,12 @@
+name = "abstracttui"
+description = "A reactive, compositor-grade terminal UI engine for Rust: fine-grained signals, damage-tracked rendering, widgets, 26..."
+author = "lpalbou"
+homepage = "https://github.com/lpalbou/AbstractTUI"
+readme = "https://raw.githubusercontent.com/lpalbou/AbstractTUI/main/README.md"
+tags = ["cli"]
+category = "AI tools"
+license = "MIT"
+
+[[installs]]
+type = "cargo"
+package = "AbstractTUI"

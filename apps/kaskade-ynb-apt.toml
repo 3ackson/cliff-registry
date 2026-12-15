@@ -1,0 +1,12 @@
+name = "kaskade-ynb-apt"
+description = "Tor with hand-picked entry, middle and exit countries – terminal UI with a world map, optional WireGuard (Mullvad/P..."
+author = "ynb-apt"
+homepage = "https://github.com/ynb-apt/kaskade"
+readme = "https://raw.githubusercontent.com/ynb-apt/kaskade/main/README.md"
+tags = ["cli"]
+category = "Shell utilities"
+license = "GPL-3.0"
+
+[[installs]]
+type = "cargo"
+package = "kaskade"

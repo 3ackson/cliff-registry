@@ -1,0 +1,12 @@
+name = "portfind"
+description = "portfind 1.0.0 Find and kill processes on ports on Windows, and see which project each one belongs to first. Terminal..."
+author = "rpratap2111"
+homepage = "https://github.com/rpratap2111/portfind"
+readme = "https://raw.githubusercontent.com/rpratap2111/portfind/main/README.md"
+tags = ["cli"]
+category = "Networking"
+license = "MIT"
+
+[[installs]]
+type = "go"
+package = "github.com/rpratap2111/portfind@latest"

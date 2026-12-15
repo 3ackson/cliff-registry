@@ -1,0 +1,12 @@
+name = "textual"
+description = "Tonic Textual"
+author = "TonicAI"
+homepage = "https://github.com/TonicAI/textual"
+readme = "https://raw.githubusercontent.com/TonicAI/textual/main/README.md"
+tags = ["cli"]
+category = "Other"
+license = "MIT"
+
+[[installs]]
+type = "pipx"
+package = "textual"

@@ -1,0 +1,12 @@
+name = "compose-preview-cli"
+description = "A terminal UI for browsing and running Jetpack Compose @Preview composables — without launching Android Studio."
+author = "ignaciotcrespo"
+homepage = "https://github.com/ignaciotcrespo/compose-preview-cli"
+readme = "https://raw.githubusercontent.com/ignaciotcrespo/compose-preview-cli/main/README.md"
+tags = ["cli"]
+category = "Shell utilities"
+license = "MIT"
+
+[[installs]]
+type = "go"
+package = "github.com/ignaciotcrespo/compose-preview-cli@latest"

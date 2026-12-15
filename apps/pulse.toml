@@ -1,0 +1,12 @@
+name = "pulse"
+description = "Lightweight terminal-based (TUI) server and application monitoring dashboard built with Go, Bubble Tea, and gopsutil."
+author = "orionnmm"
+homepage = "https://github.com/orionnmm/pulse"
+readme = "https://raw.githubusercontent.com/orionnmm/pulse/main/README.md"
+tags = ["tui"]
+category = "Monitoring"
+license = "MIT"
+
+[[installs]]
+type = "go"
+package = "github.com/orionnmm/pulse@latest"

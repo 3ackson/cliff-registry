@@ -1,0 +1,12 @@
+name = "ram"
+description = "See which app is eating your memory, as it happens. An animated terminal dashboard built with tui."
+author = "cesarferreira"
+homepage = "https://github.com/cesarferreira/ram"
+readme = "https://raw.githubusercontent.com/cesarferreira/ram/main/README.md"
+tags = ["cli"]
+category = "Monitoring"
+license = "MIT"
+
+[[installs]]
+type = "cargo"
+package = "ram"

@@ -1,0 +1,12 @@
+name = "freebuff"
+description = "Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — plus Buffy per..."
+author = "CodebuffAI"
+homepage = "https://github.com/CodebuffAI/freebuff"
+readme = "https://raw.githubusercontent.com/CodebuffAI/freebuff/main/README.md"
+tags = ["cli"]
+category = "AI tools"
+license = "APACHE-2.0"
+
+[[installs]]
+type = "npm"
+package = "freebuff"

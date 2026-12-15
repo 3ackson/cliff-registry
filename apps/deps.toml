@@ -1,0 +1,12 @@
+name = "deps"
+description = "deps: A terminal UI dashboard to monitor python dependencies across a Github organisation"
+author = "apoclyps"
+homepage = "https://github.com/apoclyps/deps"
+readme = "https://raw.githubusercontent.com/apoclyps/deps/main/README.md"
+tags = ["cli"]
+category = "Version control"
+license = "MIT"
+
+[[installs]]
+type = "pipx"
+package = "deps"

@@ -1,0 +1,12 @@
+name = "llmdog"
+description = "LLMDog is a command-line tool that helps developers share code with Large Language Models like Claude and ChatGPT."
+author = "doganarif"
+homepage = "https://github.com/doganarif/LLMDog"
+readme = "https://raw.githubusercontent.com/doganarif/LLMDog/main/README.md"
+tags = ["cli"]
+category = "AI tools"
+license = "MIT"
+
+[[installs]]
+type = "go"
+package = "github.com/doganarif/llmdog@latest"

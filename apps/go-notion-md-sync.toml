@@ -1,0 +1,12 @@
+name = "go-notion-md-sync"
+description = "CLI that syncs a folder of Markdown files with Notion pages in both directions: block-level updates, git-like staging..."
+author = "byvfx"
+homepage = "https://github.com/byvfx/go-notion-md-sync"
+readme = "https://raw.githubusercontent.com/byvfx/go-notion-md-sync/main/README.md"
+tags = ["cli"]
+category = "File management"
+license = "MIT"
+
+[[installs]]
+type = "go"
+package = "github.com/byvfx/go-notion-md-sync@latest"

@@ -1,0 +1,12 @@
+name = "reevesagents-eschatialabs"
+description = "Run Claude Code, Codex, Kimi, OpenCode, Hermes and 22 other coding agents side by side, from the CLI, TUI, Web UI or..."
+author = "EschatiaLabs"
+homepage = "https://github.com/EschatiaLabs/reevesagents"
+readme = "https://raw.githubusercontent.com/EschatiaLabs/reevesagents/master/README.md"
+tags = ["cli"]
+category = "AI tools"
+license = "APACHE-2.0"
+
+[[installs]]
+type = "npm"
+package = "reevesagents"

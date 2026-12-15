@@ -1,0 +1,12 @@
+name = "kaf"
+description = "CLI and terminal UI for Apache Kafka and Redpanda. No JVM required."
+author = "birdayz"
+homepage = "https://github.com/birdayz/kaf"
+readme = "https://raw.githubusercontent.com/birdayz/kaf/master/README.md"
+tags = ["cli"]
+category = "Shell utilities"
+license = "APACHE-2.0"
+
+[[installs]]
+type = "cargo"
+package = "kaf"

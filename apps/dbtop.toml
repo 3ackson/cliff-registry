@@ -1,0 +1,12 @@
+name = "dbtop"
+description = "A modern take on database monitoring, in an htop/btop-like terminal UI (TUI), supporting MySQL/MariaDB/Percona, Postg..."
+author = "fevangelou"
+homepage = "https://github.com/fevangelou/dbtop"
+readme = "https://raw.githubusercontent.com/fevangelou/dbtop/main/README.md"
+tags = ["tui"]
+category = "Monitoring"
+license = "GPL-3.0"
+
+[[installs]]
+type = "go"
+package = "github.com/fevangelou/dbtop@latest"
