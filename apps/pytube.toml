@@ -1,0 +1,12 @@
+name = "pytube"
+description = "Lightweight, dependency-free Python library and CLI for downloading YouTube videos, playlists, and captions."
+author = "pytube"
+homepage = "https://github.com/pytube/pytube"
+readme = "https://raw.githubusercontent.com/pytube/pytube/master/README.md"
+tags = ["cli"]
+category = "Music & media"
+license = "UNLICENSE"
+
+[[installs]]
+type = "pipx"
+package = "pytube"

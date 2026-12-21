@@ -1,0 +1,12 @@
+name = "axon"
+description = "Axon 是知你所想、办你所托的专属个人助理，统一桌面工作台、移动APP、终端 TUI、无头 CL..."
+author = "axoncraft"
+homepage = "https://github.com/axoncraft/axon"
+readme = "https://raw.githubusercontent.com/axoncraft/axon/master/README.md"
+tags = ["cli"]
+category = "Other"
+license = "MIT"
+
+[[installs]]
+type = "cargo"
+package = "axon"

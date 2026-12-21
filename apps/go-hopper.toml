@@ -1,0 +1,11 @@
+name = "go-hopper"
+description = "A terminal UI to hop between servers over SSH"
+author = "dedo1911"
+homepage = "https://github.com/dedo1911/go-hopper"
+readme = "https://raw.githubusercontent.com/dedo1911/go-hopper/main/README.md"
+tags = ["cli"]
+category = "Networking"
+
+[[installs]]
+type = "go"
+package = "github.com/dedo1911/go-hopper@latest"

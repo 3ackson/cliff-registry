@@ -1,0 +1,12 @@
+name = "mongoscope"
+description = "Terminal UI for MongoDB slow queries, live ops, replica lag, and indexes. Reads mongod logs and system.profile. Bun +..."
+author = "prodioslabs"
+homepage = "https://github.com/prodioslabs/mongoscope"
+readme = "https://raw.githubusercontent.com/prodioslabs/mongoscope/main/README.md"
+tags = ["cli"]
+category = "Databases"
+license = "MIT"
+
+[[installs]]
+type = "npm"
+package = "mongoscope"

@@ -1,0 +1,12 @@
+name = "tdns-cli"
+description = "A DNS client command-line tool, with aspirations to be a swiss army knife when it has grown up."
+author = "rotty"
+homepage = "https://github.com/rotty/tdns-cli"
+readme = "https://raw.githubusercontent.com/rotty/tdns-cli/master/README.md"
+tags = ["cli"]
+category = "Shell utilities"
+license = "GPL-3.0"
+
+[[installs]]
+type = "cargo"
+package = "tdns-cli"

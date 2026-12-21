@@ -1,0 +1,12 @@
+name = "moomux"
+description = "Run Claude Code, Codex and OpenCode in parallel, each in its own git worktree and tmux session. A terminal UI, and th..."
+author = "erickgnclvs"
+homepage = "https://github.com/erickgnclvs/moomux"
+readme = "https://raw.githubusercontent.com/erickgnclvs/moomux/main/README.md"
+tags = ["cli"]
+category = "AI tools"
+license = "MIT"
+
+[[installs]]
+type = "go"
+package = "github.com/erickgnclvs/moomux@latest"

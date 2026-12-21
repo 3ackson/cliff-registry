@@ -1,0 +1,12 @@
+name = "ship-it"
+description = "ship-it - an idea-to-merged-PR delivery pipeline for any coding agent (Claude Code, Kiro, opencode, Codex, Gemini CLI..."
+author = "samsantosb"
+homepage = "https://github.com/samsantosb/ship-it"
+readme = "https://raw.githubusercontent.com/samsantosb/ship-it/main/README.md"
+tags = ["cli"]
+category = "AI tools"
+license = "MIT"
+
+[[installs]]
+type = "pipx"
+package = "ship-it"

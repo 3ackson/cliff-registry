@@ -1,0 +1,12 @@
+name = "swfasm"
+description = "A compiler that turns a textual representation into SWF files."
+author = "kjarosh"
+homepage = "https://github.com/kjarosh/swfasm"
+readme = "https://raw.githubusercontent.com/kjarosh/swfasm/main/README.md"
+tags = ["cli"]
+category = "File management"
+license = "APACHE-2.0"
+
+[[installs]]
+type = "cargo"
+package = "swfasm"

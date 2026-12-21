@@ -1,0 +1,12 @@
+name = "cfdata-web"
+description = "CFData-Web 是一个基于 Go 的 CF IP 测试与筛选工具，提供 Web UI 与 CLI 两种形态。"
+author = "PoemMisty"
+homepage = "https://github.com/PoemMisty/CFData-WEB"
+readme = "https://raw.githubusercontent.com/PoemMisty/CFData-WEB/next/README.md"
+tags = ["cli"]
+category = "Data tools"
+license = "GPL-3.0"
+
+[[installs]]
+type = "go"
+package = "github.com/PoemMisty/CFData-WEB@latest"

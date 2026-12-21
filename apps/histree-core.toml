@@ -1,0 +1,12 @@
+name = "histree-core"
+description = "A command-line tool that provides the core functionality for storing and retrieving shell command history with direct..."
+author = "fuba"
+homepage = "https://github.com/fuba/histree-core"
+readme = "https://raw.githubusercontent.com/fuba/histree-core/main/README.md"
+tags = ["cli"]
+category = "Shell utilities"
+license = "MIT"
+
+[[installs]]
+type = "go"
+package = "github.com/fuba/histree-core@latest"

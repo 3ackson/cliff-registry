@@ -1,0 +1,12 @@
+name = "beegfs-go"
+description = "BeeGFS 🛠️ software and 📚 libraries written in Go such as the 🆕 BeeGFS command-line tool."
+author = "ThinkParQ"
+homepage = "https://github.com/ThinkParQ/beegfs-go"
+readme = "https://raw.githubusercontent.com/ThinkParQ/beegfs-go/main/README.md"
+tags = ["cli"]
+category = "Shell utilities"
+license = "OTHER"
+
+[[installs]]
+type = "go"
+package = "github.com/thinkparq/beegfs-go@latest"

@@ -1,0 +1,12 @@
+name = "krnr"
+description = "Local-first CLI command set registry, versioned runner, and 10-mode Bubble Tea TUI workbench backed by SQLite WAL."
+author = "VoxDroid"
+homepage = "https://github.com/VoxDroid/krnr"
+readme = "https://raw.githubusercontent.com/VoxDroid/krnr/main/README.md"
+tags = ["tui"]
+category = "Databases"
+license = "MIT"
+
+[[installs]]
+type = "go"
+package = "github.com/VoxDroid/krnr@latest"

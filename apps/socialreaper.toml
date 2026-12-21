@@ -1,0 +1,12 @@
+name = "socialreaper"
+description = "Collect public data from social media APIs. Supports the official APIs of Bluesky, Facebook, GitHub, Hacker News, Kic..."
+author = "ScriptSmith"
+homepage = "https://github.com/ScriptSmith/socialreaper"
+readme = "https://raw.githubusercontent.com/ScriptSmith/socialreaper/main/README.md"
+tags = ["cli"]
+category = "Version control"
+license = "MIT"
+
+[[installs]]
+type = "pipx"
+package = "socialreaper"

@@ -1,0 +1,12 @@
+name = "tvxwidgets"
+description = "tvxwidgets provides extra widgets for tview"
+author = "navidys"
+homepage = "https://github.com/navidys/tvxwidgets"
+readme = "https://raw.githubusercontent.com/navidys/tvxwidgets/main/README.md"
+tags = ["cli"]
+category = "Other"
+license = "MIT"
+
+[[installs]]
+type = "go"
+package = "github.com/navidys/tvxwidgets@latest"

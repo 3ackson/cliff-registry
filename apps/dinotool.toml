@@ -1,0 +1,12 @@
+name = "dinotool"
+description = "Command-line tool for extracting DINO, CLIP, SigLIP2, TIPSv2, RADIO, features for images and videos"
+author = "mikkoim"
+homepage = "https://github.com/mikkoim/dinotool"
+readme = "https://raw.githubusercontent.com/mikkoim/dinotool/main/README.md"
+tags = ["cli"]
+category = "Music & media"
+license = "APACHE-2.0"
+
+[[installs]]
+type = "pipx"
+package = "dinotool"

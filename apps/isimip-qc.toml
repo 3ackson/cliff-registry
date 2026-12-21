@@ -1,0 +1,12 @@
+name = "isimip-qc"
+description = "A command line tool for the quality control of climate impact data of the ISIMIP project."
+author = "ISI-MIP"
+homepage = "https://github.com/ISI-MIP/isimip-qc"
+readme = "https://raw.githubusercontent.com/ISI-MIP/isimip-qc/main/README.md"
+tags = ["cli"]
+category = "Data tools"
+license = "MIT"
+
+[[installs]]
+type = "pipx"
+package = "isimip-qc"

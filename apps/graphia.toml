@@ -1,0 +1,11 @@
+name = "graphia"
+description = "LLM RL framework for dynamic textual social graph generation"
+author = "Ji-Cather"
+homepage = "https://github.com/Ji-Cather/Graphia"
+readme = "https://raw.githubusercontent.com/Ji-Cather/Graphia/main/README.md"
+tags = ["cli"]
+category = "AI tools"
+
+[[installs]]
+type = "pipx"
+package = "Graphia"

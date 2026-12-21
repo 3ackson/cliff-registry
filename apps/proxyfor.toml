@@ -1,0 +1,12 @@
+name = "proxyfor"
+description = "A powerful and flexible proxy CLI for capturing and inspecting HTTP(S) and WS(S) traffic, with TUI and WebUI."
+author = "sigoden"
+homepage = "https://github.com/sigoden/proxyfor"
+readme = "https://raw.githubusercontent.com/sigoden/proxyfor/main/README.md"
+tags = ["cli"]
+category = "HTTP clients"
+license = "APACHE-2.0"
+
+[[installs]]
+type = "cargo"
+package = "proxyfor"

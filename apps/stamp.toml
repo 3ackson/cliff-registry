@@ -1,0 +1,12 @@
+name = "stamp"
+description = "[CVPR 2026] STAMP: Better, Stronger, Faster: Tackling the Trilemma in MLLM-based Segmentation with Simultaneous Textu..."
+author = "HKUST-LongGroup"
+homepage = "https://github.com/HKUST-LongGroup/STAMP"
+readme = "https://raw.githubusercontent.com/HKUST-LongGroup/STAMP/main/README.md"
+tags = ["cli"]
+category = "AI tools"
+license = "MIT"
+
+[[installs]]
+type = "pipx"
+package = "STAMP"

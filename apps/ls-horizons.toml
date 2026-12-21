@@ -1,0 +1,12 @@
+name = "ls-horizons"
+description = "Terminal UI for visualizing NASA's Deep Space Network in real-time"
+author = "litescript"
+homepage = "https://github.com/litescript/ls-horizons"
+readme = "https://raw.githubusercontent.com/litescript/ls-horizons/master/README.md"
+tags = ["cli"]
+category = "Networking"
+license = "APACHE-2.0"
+
+[[installs]]
+type = "go"
+package = "github.com/litescript/ls-horizons@latest"

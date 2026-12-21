@@ -1,0 +1,12 @@
+name = "ofsht"
+description = "A command-line tool for managing Git worktrees with automation features."
+author = "wadackel"
+homepage = "https://github.com/wadackel/ofsht"
+readme = "https://raw.githubusercontent.com/wadackel/ofsht/main/README.md"
+tags = ["cli"]
+category = "Version control"
+license = "MIT"
+
+[[installs]]
+type = "cargo"
+package = "ofsht"

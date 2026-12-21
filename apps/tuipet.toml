@@ -1,0 +1,12 @@
+name = "tuipet"
+description = "A terminal Digimon V-Pet (Textual + Rich, halfblock sprites)"
+author = "joeltco"
+homepage = "https://github.com/joeltco/tuipet"
+readme = "https://raw.githubusercontent.com/joeltco/tuipet/main/README.md"
+tags = ["cli"]
+category = "Shell utilities"
+license = "MIT"
+
+[[installs]]
+type = "pipx"
+package = "tuipet"

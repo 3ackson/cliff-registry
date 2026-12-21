@@ -1,0 +1,12 @@
+name = "gdenv"
+description = "The best command-line tool to install and switch between multiple versions of Godot."
+author = "bytemeadow"
+homepage = "https://github.com/bytemeadow/gdenv"
+readme = "https://raw.githubusercontent.com/bytemeadow/gdenv/main/README.md"
+tags = ["cli"]
+category = "Shell utilities"
+license = "APACHE-2.0"
+
+[[installs]]
+type = "cargo"
+package = "gdenv"

@@ -1,0 +1,12 @@
+name = "fcode"
+description = "Native Rust coding-agent harness: CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and built-in /swarm"
+author = "ftooling"
+homepage = "https://github.com/ftooling/fcode"
+readme = "https://raw.githubusercontent.com/ftooling/fcode/main/README.md"
+tags = ["cli"]
+category = "AI tools"
+license = "AGPL-3.0"
+
+[[installs]]
+type = "cargo"
+package = "fcode"

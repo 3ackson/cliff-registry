@@ -1,0 +1,12 @@
+name = "dl-coursera"
+description = "A simple, fast, and reliable Coursera downloader with CLI, TUI, and web GUI."
+author = "FLZ101"
+homepage = "https://github.com/FLZ101/dl_coursera"
+readme = "https://raw.githubusercontent.com/FLZ101/dl_coursera/master/README.md"
+tags = ["cli"]
+category = "File management"
+license = "MIT"
+
+[[installs]]
+type = "pipx"
+package = "dl_coursera"

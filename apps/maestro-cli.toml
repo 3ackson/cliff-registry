@@ -1,0 +1,12 @@
+name = "maestro-cli"
+description = "A command-line tool to play songs (or any audio, really) in the terminal."
+author = "PrajwalVandana"
+homepage = "https://github.com/PrajwalVandana/maestro-cli"
+readme = "https://raw.githubusercontent.com/PrajwalVandana/maestro-cli/master/README.md"
+tags = ["cli"]
+category = "Shell utilities"
+license = "MIT"
+
+[[installs]]
+type = "pipx"
+package = "maestro-cli"

@@ -1,0 +1,12 @@
+name = "moulti"
+description = "Moulti is a CLI-driven Terminal User Interface (TUI) displaying arbitrary outputs inside visual, collapsible blocks c..."
+author = "xavierog"
+homepage = "https://github.com/xavierog/moulti"
+readme = "https://raw.githubusercontent.com/xavierog/moulti/master/README.md"
+tags = ["cli"]
+category = "Toys & visualizers"
+license = "MIT"
+
+[[installs]]
+type = "pipx"
+package = "moulti"

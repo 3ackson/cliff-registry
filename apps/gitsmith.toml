@@ -1,0 +1,12 @@
+name = "gitsmith"
+description = "Terminal UI for GitLab & GitHub: issues, MRs/PRs, pipelines, live job logs, diffs, and a fuzzy repo switcher — one..."
+author = "suraj16thjan"
+homepage = "https://github.com/suraj16thjan/gitsmith"
+readme = "https://raw.githubusercontent.com/suraj16thjan/gitsmith/main/README.md"
+tags = ["cli"]
+category = "Version control"
+license = "MIT"
+
+[[installs]]
+type = "cargo"
+package = "gitsmith"

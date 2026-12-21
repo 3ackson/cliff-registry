@@ -1,0 +1,12 @@
+name = "goodreads-cli"
+description = "Command line tool to manage your books in Goodreads"
+author = "yareeh"
+homepage = "https://github.com/yareeh/goodreads-cli"
+readme = "https://raw.githubusercontent.com/yareeh/goodreads-cli/main/README.md"
+tags = ["cli"]
+category = "Shell utilities"
+license = "MIT"
+
+[[installs]]
+type = "go"
+package = "github.com/yareeh/goodreads-cli@latest"

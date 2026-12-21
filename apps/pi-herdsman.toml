@@ -1,0 +1,12 @@
+name = "pi-herdsman"
+description = "Asynchronous subagents and multi-agent orchestration for the Pi coding agent. Delegate background tasks, coordinate A..."
+author = "boadij"
+homepage = "https://github.com/boadij/pi-herdsman"
+readme = "https://raw.githubusercontent.com/boadij/pi-herdsman/main/README.md"
+tags = ["cli"]
+category = "AI tools"
+license = "APACHE-2.0"
+
+[[installs]]
+type = "npm"
+package = "pi-herdsman"

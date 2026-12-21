@@ -1,0 +1,12 @@
+name = "griffe-tui"
+description = "A textual user interface for Griffe."
+author = "mkdocstrings"
+homepage = "https://github.com/mkdocstrings/griffe-tui"
+readme = "https://raw.githubusercontent.com/mkdocstrings/griffe-tui/main/README.md"
+tags = ["cli"]
+category = "Other"
+license = "ISC"
+
+[[installs]]
+type = "pipx"
+package = "griffe-tui"

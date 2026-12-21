@@ -1,0 +1,12 @@
+name = "lowb"
+description = "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡..."
+author = "xuliang2024"
+homepage = "https://github.com/xuliang2024/lowb"
+readme = "https://raw.githubusercontent.com/xuliang2024/lowb/main/README.md"
+tags = ["cli"]
+category = "AI tools"
+license = "OTHER"
+
+[[installs]]
+type = "npm"
+package = "lowb"

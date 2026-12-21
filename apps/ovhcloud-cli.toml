@@ -1,0 +1,12 @@
+name = "ovhcloud-cli"
+description = "☀ Official Command Line Interface to manage your OVHcloud services ☁"
+author = "ovh"
+homepage = "https://github.com/ovh/ovhcloud-cli"
+readme = "https://raw.githubusercontent.com/ovh/ovhcloud-cli/main/README.md"
+tags = ["cli"]
+category = "DevOps"
+license = "APACHE-2.0"
+
+[[installs]]
+type = "go"
+package = "github.com/ovh/ovhcloud-cli@latest"

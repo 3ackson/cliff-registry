@@ -1,0 +1,12 @@
+name = "blip"
+description = "A lightweight internet speed test utility (TUI & command), written in Rust."
+author = "picogeeks"
+homepage = "https://github.com/picogeeks/blip"
+readme = "https://raw.githubusercontent.com/picogeeks/blip/main/README.md"
+tags = ["cli"]
+category = "Developer tools"
+license = "MIT"
+
+[[installs]]
+type = "cargo"
+package = "blip"

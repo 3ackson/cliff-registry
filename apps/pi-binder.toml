@@ -1,0 +1,12 @@
+name = "pi-binder"
+description = "Pi extension that keeps the engineering story of agent work (plan, findings, checks, decisions) in one binder per ses..."
+author = "andykog"
+homepage = "https://github.com/andykog/pi-binder"
+readme = "https://raw.githubusercontent.com/andykog/pi-binder/main/README.md"
+tags = ["cli"]
+category = "AI tools"
+license = "MIT"
+
+[[installs]]
+type = "npm"
+package = "pi-binder"
